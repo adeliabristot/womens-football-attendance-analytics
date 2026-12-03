@@ -1,0 +1,348 @@
+---
+title: "Beyond the Game"
+subtitle: "Predicting and Sustaining Attendance Growth in the Women's Super League"
+author: "Adélia Bristot"
+date: "December 2, 2026"
+format:
+  pptx:
+    slide-level: 2
+execute:
+  echo: false
+  warning: false
+  message: false
+engine: knitr
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+set.seed(42)
+
+source("01_data_cleaning.R")
+
+library(randomForest)
+
+navy <- "#153B50"
+teal <- "#2A9D8F"
+coral <- "#E76F51"
+```
+
+## Beyond Attendance: The Business Challenge
+
+**Business Question**
+
+How can Women's Super League clubs use historical match data to predict stadium attendance and develop strategies to sustain audience growth?
+
+**Decision Makers**
+
+- Commercial Directors
+- Marketing Managers
+- League Executives
+- Stadium Operations Managers
+
+**Strategic Objective**
+
+Transform attendance data into actionable strategies for sustainable audience growth, supporter retention, and responsible commercial investment.
+
+## The Data Behind the Strategy
+
+- **528 matches** across four WSL seasons (2021/22–2024/25).
+- **15 variables** covering attendance, scheduling and team performance.
+- **75/25 chronological split** for model training and testing.
+
+**Analytical Approach**
+
+- Descriptive: attendance trends and audience behavior.
+- Predictive: Linear Regression and Random Forest.
+- Prescriptive: commercial strategies and growth scenarios.
+
+**Data Source:** English Women's Football Database.
+
+**Tools:** R, Quarto and Machine Learning.
+
+## Rapid Growth Does Not Guarantee Sustainability
+
+```{r}
+#| label: slide-attendance-growth
+#| fig-width: 9
+#| fig-height: 3.5
+
+season_avg <- aggregate(
+  attendance ~ season,
+  data = wsl_cleaned,
+  FUN = mean
+)
+
+par(mar = c(4, 4, 1, 1))
+
+plot(
+  seq_len(nrow(season_avg)),
+  season_avg$attendance,
+  type = "o",
+  lwd = 3,
+  pch = 19,
+  col = teal,
+  xaxt = "n",
+  xlab = "Season",
+  ylab = "Average Attendance",
+  ylim = c(0, 8500),
+  bty = "n"
+)
+
+axis(
+  1,
+  at = seq_len(nrow(season_avg)),
+  labels = season_avg$season
+)
+
+text(
+  seq_len(nrow(season_avg)),
+  season_avg$attendance,
+  labels = format(round(season_avg$attendance),
+                  big.mark = ","),
+  pos = 3,
+  col = navy,
+  font = 2
+)
+```
+
+- **+243.1%** attendance growth across four seasons.
+- **−9.5%** attendance decline in 2024/25.
+
+**Business implication:** Audience retention must become a strategic priority.
+
+## The Average Does Not Tell the Whole Story
+
+```{r}
+#| label: slide-attendance-distribution
+#| fig-width: 9
+#| fig-height: 3.5
+
+par(mar = c(4, 4, 1, 1))
+
+hist(
+  wsl_cleaned$attendance,
+  breaks = 30,
+  col = teal,
+  border = "white",
+  main = "",
+  xlab = "Spectators per Match",
+  ylab = "Number of Matches"
+)
+
+abline(
+  v = mean(wsl_cleaned$attendance),
+  col = coral,
+  lwd = 3,
+  lty = 2
+)
+
+abline(
+  v = median(wsl_cleaned$attendance),
+  col = navy,
+  lwd = 3,
+  lty = 2
+)
+
+legend(
+  "topright",
+  legend = c("Mean: 5,340", "Median: 2,553"),
+  col = c(coral, navy),
+  lwd = 3,
+  lty = 2,
+  bty = "n"
+)
+```
+
+- **60,160:** highest recorded attendance.
+- **242:** lowest recorded attendance.
+
+**Business implication:** Exceptional crowds should not define expectations for typical fixtures.
+
+## One League, Different Commercial Realities
+
+```{r}
+#| label: slide-club-comparison
+#| fig-width: 9
+#| fig-height: 3.2
+
+club_names <- c("Chelsea", "Manchester United", "Arsenal")
+club_mean <- c(6908, 8022, 19335)
+
+par(mar = c(3, 10, 1, 2))
+
+bp <- barplot(
+  club_mean,
+  names.arg = club_names,
+  horiz = TRUE,
+  las = 1,
+  col = c(navy, navy, teal),
+  border = NA,
+  xlim = c(0, 23000),
+  xlab = "Average Spectators per Match"
+)
+
+text(
+  club_mean,
+  bp,
+  labels = format(club_mean, big.mark = ","),
+  pos = 4,
+  col = navy,
+  font = 2
+)
+```
+
+**Scheduling Insights**
+
+- Weekend matches attracted 23.7% higher average attendance.
+- Median attendance differed by only 32 spectators.
+
+**Business implication:** Club-specific strategies matter more than relying on scheduling changes alone.
+
+## Random Forest Delivers the Strongest Performance
+
+```{r}
+#| label: slide-model-performance
+#| fig-width: 9
+#| fig-height: 3.5
+
+model_errors <- matrix(
+  c(5269, 10264,
+    6438, 8466,
+    4762, 7100),
+  nrow = 2
+)
+
+par(mar = c(4, 4, 1, 1))
+
+bp <- barplot(
+  model_errors,
+  beside = TRUE,
+  names.arg = c("Baseline", "Linear Regression", "Random Forest"),
+  col = c(teal, navy),
+  border = NA,
+  ylim = c(0, 12500),
+  ylab = "Prediction Error (Spectators)",
+  las = 1
+)
+
+text(
+  bp,
+  model_errors,
+  labels = format(model_errors, big.mark = ","),
+  pos = 3,
+  cex = 0.8
+)
+
+legend(
+  "topright",
+  legend = c("MAE", "RMSE"),
+  fill = c(teal, navy),
+  bty = "n",
+  horiz = TRUE
+)
+```
+
+- **30.8% lower RMSE** compared with the baseline.
+- **9.6% lower MAE** compared with the baseline.
+- **R-squared: 0.507.**
+
+**Business implication:** Use forecasts to support managerial decisions, not replace them.
+
+## From Predictions to Business Decisions
+
+**Forecast**
+
+Estimate expected attendance using historical match data.
+
+**Contextualize**
+
+Refine predictions using advance ticket sales, stadium capacity and promotional activities.
+
+**Act**
+
+- Allocate matchday operational resources.
+- Identify fixtures requiring additional marketing.
+- Develop targeted audience engagement campaigns.
+
+**Evaluate**
+
+Compare actual attendance with forecasts and improve future decisions.
+
+**Key principle:** Low predicted attendance should trigger strategic intervention, not reduced investment.
+
+## Five Strategies for Sustainable Growth
+
+1. **Fixture-Specific Commercial Plans**  
+   Tailor marketing and operational strategies to each fixture.
+
+2. **Supporter Retention**  
+   Convert occasional spectators into regular supporters.
+
+3. **Forecast-Assisted Planning**  
+   Integrate attendance forecasts into matchday decisions.
+
+4. **Commercial Data Infrastructure**  
+   Collect ticketing, pricing, venue and marketing data.
+
+5. **Experimentation and Measurement**  
+   Test commercial initiatives and measure incremental impact.
+
+## Turning Strategy into Measurable Growth
+
+**Proposed 12-Month Pilot Program**
+
+| Timeline | Key Activity |
+|---|---|
+| Months 1–2 | Data preparation and benchmarks |
+| Months 3–4 | Forecast development and pilot design |
+| Months 5–8 | Commercial strategy implementation |
+| Months 9–10 | Performance evaluation |
+| Months 11–12 | Strategy refinement and expansion |
+
+**Proposed Performance Targets**
+
+- 5% increase in average and median attendance.
+- 5 percentage-point increase in repeat attendance rate.
+- 15% reduction in forecasting MAE.
+
+**Potential Impact:** Approximately 44,000 additional admissions per comparable season.
+
+*Illustrative management targets, not guaranteed outcomes.*
+
+## Responsible Analytics: Growth Without Reinforcing Inequality
+
+| Risk | Mitigation |
+|---|---|
+| Historical investment bias | Maintain minimum marketing investment |
+| Forecasting uncertainty | Human oversight and scenario planning |
+| Missing commercial variables | Improve data collection |
+| Supporter privacy | Anonymization and responsible data governance |
+| Changing market conditions | Continuous model performance monitoring |
+
+**Key Limitation**
+
+Historical attendance reflects realized demand under previous conditions, not the full potential of women's football.
+
+**Ethical Commitment**
+
+Use analytics to expand opportunities, not reinforce existing inequalities.
+
+## Beyond the Game: A Call to Action
+
+**Final Recommendation**
+
+Launch a 12-month forecast-assisted audience development pilot across participating WSL clubs.
+
+**Three Strategic Priorities**
+
+- Predict attendance with responsible analytics.
+- Invest in audience development and supporter retention.
+- Measure, refine and scale successful commercial initiatives.
+
+**Success means building consistent audiences, not simply breaking attendance records.**
+
+> Historical attendance should serve as a starting point for growth, never as a ceiling on its potential.
+
+Adélia Bristot | Beyond the Game

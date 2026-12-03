@@ -1,0 +1,549 @@
+---
+title: "Beyond the Game"
+subtitle: "Predicting and Sustaining Attendance Growth in the Women's Super League"
+author: "Adélia Bristot"
+date: "December 2, 2026"
+format:
+  typst:
+    papersize: us-letter
+    fontsize: 10.5pt
+    margin:
+      x: 0.75in
+      y: 0.75in
+    toc: false
+    toc-depth: 1
+    number-sections: true
+    section-numbering: "1.1"
+  html:
+    theme: flatly
+    toc: true
+    number-sections: true
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+engine: knitr
+---
+
+```{r}
+#| label: setup
+#| results: hide
+
+set.seed(42)
+
+source("01_data_cleaning.R")
+
+library(randomForest)
+
+navy <- "#153B50"
+teal <- "#2A9D8F"
+coral <- "#E76F51"
+```
+# Executive Summary
+
+Women's Super League (WSL) clubs should implement a pilot attendance forecasting program that combines historical match data, commercial intelligence, and targeted audience development strategies. Rather than concentrating investment exclusively on historically high-attendance fixtures, clubs should use forecasts to identify growth opportunities, improve operational planning, and develop sustainable fan engagement.
+
+This report analyzes 528 WSL matches across four seasons, from 2021/22 to 2024/25, using descriptive, predictive, and prescriptive analytics to investigate attendance growth and its commercial implications.
+
+The analysis reveals three central findings:
+
+- Average match attendance increased by 243.1%, from 1,943 spectators in 2021/22 to 6,665 in 2024/25. However, a 9.5% decline in the final season demonstrates that sustained growth cannot be taken for granted.
+- The considerable difference between mean attendance (5,340) and median attendance (2,553) highlights the influence of exceptional high-attendance fixtures and the need for differentiated commercial strategies.
+- Random Forest regression demonstrated the strongest predictive performance among the evaluated models, although substantial forecasting uncertainty remains.
+
+A proposed pilot program should target a 5% increase in average attendance through targeted marketing, community engagement, and improved matchday planning. Based on the 2024/25 season average, achieving this target would represent approximately 333 additional spectators per match, or nearly 44,000 additional admissions across a comparable 132-match season. This figure represents a proposed performance target rather than a statistically established causal impact.
+
+The primary strategic risk is that historical attendance forecasts may reproduce existing investment inequalities within women's football. To mitigate this risk, clubs should maintain minimum audience development investments, incorporate contextual information into forecasting decisions, and monitor performance across different clubs and attendance categories.
+
+# Business Context and Objectives
+
+## Business Context
+
+The growth of women's football represents a significant commercial opportunity for clubs, leagues, sponsors, and other stakeholders. However, increasing visibility does not automatically guarantee consistent stadium attendance or long-term financial sustainability.
+
+The Women's Super League faces four key commercial challenges:
+
+- **Audience acquisition:** attracting new spectators.
+- **Supporter retention:** converting occasional visitors into regular supporters.
+- **Revenue planning:** managing substantial variations in match attendance.
+- **Resource allocation:** balancing stadium capacity, marketing investment, and matchday operations.
+
+From a sport management perspective, sustainable growth requires building a consistent supporter base rather than relying exclusively on exceptional high-attendance fixtures.
+
+## Business Question
+
+**How can Women's Super League clubs use historical match data to predict stadium attendance and develop strategies to sustain audience growth?**
+
+## Decision Makers
+
+| Stakeholder | Business Responsibility |
+|---|---|
+| Commercial Directors | Revenue growth and resource allocation |
+| Marketing Managers | Audience acquisition and retention |
+| League Executives | Competition-wide commercial sustainability |
+| Operations Managers | Stadium capacity and matchday planning |
+
+## Strategic Objectives
+
+The project integrates three complementary analytical approaches:
+
+- **Descriptive Analytics — What happened?** Identify historical attendance trends and differences across clubs and match schedules.
+
+- **Predictive Analytics — What is likely to happen?** Evaluate the ability of historical match information to support attendance forecasting.
+
+- **Prescriptive Analytics — What should we do?** Develop actionable commercial strategies for sustainable audience growth and responsible investment.
+
+The central objective is to translate analytical findings into practical sport management decisions without limiting the development potential of women's football.
+
+# Data and Methodology
+
+## Data Source and Selection
+
+The analysis uses publicly available historical match records from the English Women's Football Database, an open-source repository containing information about English women's football competitions.
+
+The original match dataset contains 2,540 records, of which 1,335 correspond to the Women's Super League. To ensure consistency and reduce the influence of incomplete attendance reporting, the analytical sample was restricted to four seasons with complete attendance records, from 2021/22 to 2024/25.
+
+The final dataset consists of 528 matches and 15 variables, with 132 matches representing each season.
+
+## Data Preparation
+
+Data preparation was conducted in R and included data type conversion, missing-value assessment, duplicate verification, and feature engineering.
+
+Missing attendance records were not treated as zero, since an unreported attendance figure does not necessarily indicate that no spectators attended the match. Exceptionally high attendance values were retained because they represent commercially relevant observations rather than automatically being classified as errors.
+
+Additional variables were developed to capture information available before each match:
+
+- Season and calendar month.
+- Day of the week and weekend scheduling.
+- Recent home and away team performance, measured through average points earned over up to five previous league matches.
+- Historical home attendance, calculated using up to five previous home matches with recorded attendance.
+
+These variables connect sporting performance, scheduling, and historical audience behavior to the attendance forecasting problem.
+
+## Predictive Methodology
+
+Three forecasting approaches were evaluated:
+
+| Model | Purpose |
+|---|---|
+| Historical Mean Baseline | Establish a simple performance benchmark. |
+| Multiple Linear Regression | Examine linear relationships between attendance and its predictors. |
+| Random Forest Regression | Capture nonlinear relationships and interactions between predictors. |
+
+The first three seasons, comprising 396 matches, were used for model training. The remaining 132 matches from the 2024/25 season were reserved for testing.
+
+This chronological approach reflects a realistic forecasting environment in which predictions rely on previously available information. Historical predictors were updated using information available before each individual match.
+
+A complementary seeded random split was also conducted to assess performance under an alternative validation strategy.
+
+Model performance was measured using Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and R-squared. These metrics provide complementary perspectives on forecasting accuracy, large prediction errors, and predictive performance relative to observed attendance variability.
+
+The complete analytical workflow was implemented using R and Quarto, supporting transparency, reproducibility, and future methodological improvements.
+
+# Descriptive Analytics Findings
+
+## Attendance Growth and Sustainability
+
+The WSL experienced substantial attendance growth during the four seasons analyzed.
+
+| Season | Mean Attendance | Median Attendance |
+|---|---:|---:|
+| 2021/22 | 1,943 | 1,349 |
+| 2022/23 | 5,387 | 2,966 |
+| 2023/24 | 7,366 | 3,414 |
+| 2024/25 | 6,665 | 3,070 |
+
+```{r}
+#| label: fig-report-growth
+#| fig-width: 8
+#| fig-height: 4
+#| fig-cap: "Evolution of mean and median WSL attendance."
+
+season_mean <- aggregate(
+  attendance ~ season,
+  data = wsl_cleaned,
+  FUN = mean
+)
+
+season_median <- aggregate(
+  attendance ~ season,
+  data = wsl_cleaned,
+  FUN = median
+)
+
+x <- seq_len(nrow(season_mean))
+
+par(mar = c(4, 5, 2, 2))
+
+plot(
+  x, season_mean$attendance,
+  type = "o",
+  pch = 19,
+  lwd = 3,
+  col = teal,
+  xaxt = "n",
+  ylim = c(0, 9000),
+  xlab = "Season",
+  ylab = "Spectators per Match",
+  bty = "l"
+)
+
+axis(1, at = x, labels = season_mean$season)
+
+lines(
+  x, season_median$attendance,
+  type = "o",
+  pch = 19,
+  lwd = 3,
+  col = navy
+)
+
+legend(
+  "topleft",
+  legend = c("Mean", "Median"),
+  col = c(teal, navy),
+  lwd = 3,
+  pch = 19,
+  bty = "n"
+)
+```
+
+Average attendance increased by 243.1% between the first and final seasons. However, the 9.5% decline in 2024/25 indicates that rapid audience expansion does not necessarily translate into continuous growth.
+
+Median attendance also declined from approximately 3,414 to 3,070 spectators in the final season. This suggests that the decline was not limited to changes in the average caused by exceptional fixtures.
+
+Commercial departments should therefore prioritize audience retention alongside audience acquisition.
+
+## Attendance Distribution and Commercial Planning
+
+Across the 528 matches analyzed, average attendance was 5,340 spectators, while median attendance was considerably lower at 2,553.
+
+Attendance ranged from 242 to 60,160 spectators, with a standard deviation of approximately 9,355. This substantial variability demonstrates the limitations of using a single attendance benchmark for all fixtures.
+
+```{r}
+#| label: fig-report-distribution
+#| fig-width: 8
+#| fig-height: 4
+#| fig-cap: "Distribution of match attendance across the analytical sample."
+
+par(mar = c(4, 5, 2, 2))
+
+hist(
+  wsl_cleaned$attendance,
+  breaks = seq(0, 65000, by = 2500),
+  col = teal,
+  border = "white",
+  main = "",
+  xlab = "Spectators per Match",
+  ylab = "Number of Matches"
+)
+
+abline(
+  v = mean(wsl_cleaned$attendance),
+  col = coral,
+  lwd = 3,
+  lty = 2
+)
+
+abline(
+  v = median(wsl_cleaned$attendance),
+  col = navy,
+  lwd = 3,
+  lty = 2
+)
+
+legend(
+  "topright",
+  legend = c("Mean: 5,340", "Median: 2,553"),
+  col = c(coral, navy),
+  lwd = 3,
+  lty = 2,
+  bty = "n"
+)
+```
+
+High-attendance fixtures represent important commercial opportunities, but they should not be treated as representative of typical league matches.
+
+Clubs should develop differentiated operational and marketing strategies according to anticipated attendance levels.
+
+## Differences Across Clubs
+
+Arsenal recorded the highest average home attendance, with approximately 19,335 spectators per match, compared with 8,022 for Manchester United and 6,908 for Chelsea.
+
+However, Arsenal's median attendance was approximately 3,985 spectators, demonstrating considerable variation even within the league's highest-attendance club.
+
+These differences highlight the importance of investigating stadium accessibility, venue selection, marketing investment, and supporter engagement rather than attributing commercial success exclusively to sporting performance.
+
+## Match Scheduling
+
+Weekend matches attracted approximately 23.7% higher average attendance than weekday matches. Nevertheless, median attendance differed by only 32 spectators.
+
+Furthermore, 89.6% of the analyzed fixtures occurred on weekends, limiting the comparability of the two scheduling categories.
+
+Consequently, the available evidence does not establish that moving fixtures to weekends would independently generate substantial attendance growth.
+
+Scheduling decisions should be integrated with broader commercial strategies rather than treated as an isolated solution.
+
+# Predictive Analytics Findings
+
+## Forecasting Performance
+
+The predictive analysis investigated whether historical match information could improve attendance forecasting compared with a simple historical average.
+
+The following results were obtained from the chronological test dataset, consisting of 132 matches from the 2024/25 season.
+
+| Model | MAE | RMSE | R-squared |
+|---|---:|---:|---:|
+| Historical Mean Baseline | 5,269 | 10,264 | -0.031 |
+| Multiple Linear Regression | 6,438 | 8,466 | 0.299 |
+| Random Forest | 4,762 | 7,100 | 0.507 |
+
+```{r}
+#| label: fig-report-models
+#| fig-width: 8
+#| fig-height: 4.5
+#| fig-cap: "Comparison of predictive model errors on the chronological test dataset."
+
+errors <- matrix(
+  c(5269.257, 10263.728,
+    6438.479, 8466.471,
+    4761.984, 7100.201),
+  nrow = 2
+)
+
+par(mar = c(4, 5, 2, 2))
+
+positions <- barplot(
+  errors,
+  beside = TRUE,
+  names.arg = c(
+    "Baseline",
+    "Linear Regression",
+    "Random Forest"
+  ),
+  col = c(navy, teal),
+  border = NA,
+  ylim = c(0, 13000),
+  ylab = "Prediction Error (Spectators)"
+)
+
+text(
+  positions,
+  errors,
+  labels = format(round(errors), big.mark = ","),
+  pos = 3,
+  cex = 0.8
+)
+
+legend(
+  "topright",
+  legend = c("MAE", "RMSE"),
+  fill = c(navy, teal),
+  bty = "n"
+)
+```
+
+Random Forest achieved the strongest performance, reducing average absolute prediction error by approximately 9.6% and RMSE by 30.8% compared with the historical mean baseline.
+
+These improvements demonstrate that historical match information contains useful predictive signals. However, an average absolute error of approximately 4,762 spectators remains substantial relative to typical WSL attendance.
+
+Therefore, the model is not sufficiently accurate to independently determine stadium capacity, staffing requirements, or revenue expectations.
+
+## Key Attendance Predictors
+
+Historical home attendance emerged as the most important predictor according to Random Forest permutation importance, followed by season and recent home team performance.
+
+This finding highlights the importance of understanding individual clubs' historical audience patterns rather than relying exclusively on league-wide averages.
+
+Calendar variables demonstrated less consistent predictive value, suggesting that scheduling decisions alone cannot adequately explain attendance variability.
+
+Nevertheless, predictor importance should not be interpreted as evidence of causation.
+
+## Commercial Value of Attendance Forecasting
+
+Despite its limitations, predictive analytics can support several commercial decisions:
+
+- Identifying fixtures that may require additional promotional investment.
+- Supporting preliminary stadium capacity and staffing assessments.
+- Establishing attendance benchmarks for individual clubs.
+- Comparing realized attendance with forecast expectations.
+- Identifying unusual attendance patterns that require further investigation.
+
+The recommended approach is to use attendance forecasting as an early-stage planning instrument, continuously updating expectations with ticket sales, venue information, promotional activities, and other relevant commercial indicators.
+
+The model should support managerial decisions rather than replace them.
+
+# Prescriptive Analytics and Strategic Recommendations
+
+Based on the descriptive and predictive findings, this report proposes five complementary strategies to support sustainable attendance growth in the Women's Super League.
+
+## Strategy 1: Develop Fixture-Specific Commercial Plans
+
+Clubs should replace uniform matchday strategies with differentiated approaches based on anticipated attendance, historical audience patterns, and commercial opportunities.
+
+High-demand fixtures should focus on maximizing stadium utilization, sponsorship activation, and spectator experience. Lower-demand fixtures should receive targeted audience development initiatives, including community partnerships, school engagement, and accessible ticket packages.
+
+Importantly, lower attendance forecasts should trigger investigation and strategic intervention rather than automatic reductions in marketing investment.
+
+## Strategy 2: Convert Occasional Spectators into Regular Supporters
+
+The substantial difference between average and median attendance suggests that exceptional fixtures do not necessarily translate into consistently large audiences.
+
+Clubs should use high-attendance matches as opportunities to acquire new supporters and encourage repeat attendance through:
+
+- Personalized follow-up communications.
+- Multi-match ticket packages.
+- Loyalty and membership programs.
+- Community engagement initiatives.
+- Incentives to attend subsequent fixtures.
+
+Success should be measured through repeat attendance and supporter retention, rather than exclusively through record-breaking crowds.
+
+## Strategy 3: Implement Forecast-Assisted Matchday Planning
+
+Commercial and stadium operations departments should introduce attendance forecasting as a preliminary planning instrument.
+
+Forecasts should be updated as additional information becomes available, particularly advance ticket sales, venue capacity, promotional activities, and opponent attractiveness.
+
+Given the substantial prediction errors identified in this analysis, managers should develop low, moderate, and high attendance scenarios rather than relying on a single forecast.
+
+This approach would support more flexible staffing, security, concessions, and ticketing decisions while reducing the risks associated with forecasting uncertainty.
+
+## Strategy 4: Establish a Commercial Data Infrastructure
+
+The WSL and its clubs should establish standardized data collection practices that integrate sporting, operational, and commercial information.
+
+Priority variables should include stadium capacity, venue selection, ticket prices, advance ticket sales, marketing expenditure, promotional campaigns, and anonymized supporter retention indicators.
+
+These additional variables could help distinguish realized attendance from potential audience demand and improve future forecasting models.
+
+## Strategy 5: Test and Measure Growth Initiatives
+
+Clubs should evaluate commercial interventions through structured pilot programs rather than assume that a particular strategy will automatically increase attendance.
+
+Comparable fixtures should be used to test ticket packages, community outreach, digital campaigns, and supporter retention initiatives. Where feasible, randomized or matched comparison groups should be established to estimate the incremental impact of each intervention.
+
+A preliminary attendance growth target of 5% is proposed for the pilot program.
+
+| Scenario | Average Attendance | Additional Seasonal Admissions |
+|---|---:|---:|
+| Current benchmark | 6,665 | 0 |
+| Conservative growth (3%) | 6,865 | 26,395 |
+| Target growth (5%) | 6,999 | 43,991 |
+| Ambitious growth (10%) | 7,332 | 87,982 |
+
+These scenarios assume a comparable 132-match season and use the 2024/25 average attendance as the benchmark. They represent illustrative planning targets, not statistically established forecasts of intervention outcomes.
+
+The proposed strategies should ultimately be evaluated according to their ability to increase recurring attendance, improve commercial sustainability, and expand access to women's football.
+
+# Ethical Considerations and Limitations
+
+## Historical Bias and Commercial Inequality
+
+One of the most significant risks associated with attendance forecasting in women's football is the reproduction of historical inequalities.
+
+Recorded attendance reflects more than consumer interest. It is also influenced by previous investment decisions, stadium accessibility, promotional resources, media exposure, and institutional support.
+
+Using historical attendance as the primary basis for future investment decisions could create a self-reinforcing cycle in which historically underfunded clubs continue to receive fewer commercial resources.
+
+To prevent this outcome, clubs should establish minimum marketing investment levels and allocate additional resources to audience development opportunities, regardless of historical attendance figures.
+
+## Forecasting Limitations
+
+Although Random Forest demonstrated stronger predictive performance than the alternative models, its forecasting errors remain substantial.
+
+The absence of stadium capacity, ticket pricing, promotional expenditure, venue selection, and advance ticket sales limits the model's ability to distinguish between realized attendance and potential demand.
+
+Furthermore, the analysis covers only four complete seasons of a rapidly evolving sporting competition. Historical relationships may change as the league develops commercially.
+
+Forecasts should therefore be updated regularly, monitored for systematic errors, and supplemented with contextual information. 
+
+## Privacy and Data Governance
+
+The current analysis uses publicly available match-level information without personally identifiable spectator data.
+
+Future integration of ticketing and customer relationship management systems should incorporate data minimization, appropriate consent where required, anonymization where feasible, secure storage, and restricted access.
+
+Supporter data should be used to improve accessibility, engagement, and spectator experience without introducing discriminatory targeting practices.
+
+## Accountability and Risk Mitigation
+
+| Risk | Potential Consequence | Mitigation |
+|---|---|---|
+| Historical investment bias | Continued commercial inequality | Minimum investment commitments |
+| Forecasting errors | Inadequate operational resources | Human review and scenario planning |
+| Missing contextual variables | Misinterpretation of audience demand | Improved data collection |
+| Privacy concerns | Inappropriate use of supporter data | Responsible data governance |
+| Changing market conditions | Declining model reliability | Regular performance monitoring |
+
+Ultimately, responsible analytics requires recognizing that historical data describe what has occurred under previous conditions, not necessarily what could occur under improved circumstances.
+
+Attendance forecasting should contribute to expanding opportunities within women's football rather than establishing artificial limits on its commercial potential.
+
+# Implementation Plan and Conclusion
+
+## Proposed Implementation Roadmap
+
+A phased implementation over a 12-month period is recommended to allow clubs to evaluate the effectiveness of attendance forecasting and audience development initiatives before expanding their adoption.
+
+| Phase | Timeline | Key Activities | Responsibility |
+|---|---|---|---|
+| Preparation | Months 1–2 | Standardize data collection and establish attendance benchmarks. | Analytics and Commercial Teams |
+| Pilot Development | Months 3–4 | Improve forecasting models and identify pilot fixtures. | Analytics and Marketing Teams |
+| Pilot Implementation | Months 5–8 | Test targeted campaigns, ticket packages, and retention initiatives. | Marketing and Operations Teams |
+| Performance Evaluation | Months 9–10 | Assess forecasting accuracy, attendance growth, and commercial outcomes. | Analytics and Commercial Directors |
+| Expansion | Months 11–12 | Refine successful strategies and evaluate broader implementation. | Club and League Executives |
+
+## Key Performance Indicators
+
+The following indicators should be monitored throughout the implementation period.
+
+| KPI | Proposed Target |
+|---|---|
+| Average match attendance | 5% increase |
+| Median match attendance | 5% increase |
+| Repeat spectator attendance rate | 5 percentage-point increase |
+| Forecasting MAE | 15% reduction from the current Random Forest benchmark |
+| Stadium utilization | Improvement relative to comparable fixtures |
+| Minimum audience development investment | Maintained across participating clubs |
+
+These targets represent proposed management objectives rather than guaranteed outcomes. Indicators unavailable in the current dataset should be measured during the preparation phase to establish appropriate baselines.
+
+Monthly monitoring and quarterly strategic reviews should be conducted to identify performance gaps, evaluate commercial interventions, and ensure that forecasting tools do not reinforce historical investment inequalities.
+
+## Conclusion
+
+The Women's Super League has demonstrated considerable capacity for audience growth. However, the attendance decline observed during the final season highlights the importance of developing strategies that extend beyond attracting exceptional crowds.
+
+This analysis demonstrates that historical match information can contribute to attendance forecasting, with Random Forest outperforming the other evaluated approaches. Nevertheless, predictive accuracy remains insufficient for fully automated commercial or operational decisions.
+
+The most valuable application of analytics is therefore not simply anticipating attendance but identifying opportunities to improve it.
+
+WSL clubs should adopt a forecast-assisted audience development strategy that combines historical data, commercial experimentation, supporter retention, responsible investment, and continuous performance monitoring.
+
+Success should ultimately be measured not only by record-breaking attendance figures but also by the development of consistent, recurring, and accessible participation in women's football.
+
+Historical attendance should serve as a starting point for growth, never as a ceiling on its potential.
+
+# References
+
+Breiman, L. (2001). Random forests. *Machine Learning, 45*, 5–32. https://doi.org/10.1023/A:1010933404324
+
+Hyndman, R. J., & Athanasopoulos, G. (2021). *Forecasting: Principles and practice* (3rd ed.). OTexts. https://otexts.com/fpp3/
+
+Liaw, A., & Wiener, M. (2002). Classification and regression by randomForest. *R News, 2*(3), 18–22.
+
+Probjects. (n.d.). *English Women's Football Database* [Data set]. GitHub. https://github.com/probjects/ewf-database
+
+Posit. (n.d.). *Quarto*. https://quarto.org/
+
+# Reproducibility Statement
+
+All quantitative findings presented in this report are based on the accompanying analytical files and cleaned dataset.
+
+The complete data preparation, exploratory analysis, predictive modeling, model evaluation, and visualization workflows are documented in the project's R and Quarto source files.
+
+The original dataset is publicly available through the English Women's Football Database repository.
+
+All proposed commercial growth scenarios and implementation targets are illustrative management objectives and should not be interpreted as empirically validated causal estimates.

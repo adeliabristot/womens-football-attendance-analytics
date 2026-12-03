@@ -1,0 +1,23 @@
+# Quarto temporary files
+.quarto/
+*_files/
+
+# Academic submission archives
+*.zip
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.Renviron
+.env

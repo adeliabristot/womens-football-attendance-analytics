@@ -1,0 +1,529 @@
+"match_id","date","season","season_year","home_team_id","home_team_name","away_team_id","away_team_name","attendance","month","day_of_week","is_weekend","home_recent_form","away_recent_form","home_historical_attendance"
+"M-2021-2022-1-001-M",2021-09-03,"2021-2022",2021,"T-021-T","Manchester United Women","T-023-T","Reading Women",2111,9,"Friday",0,2.4,0.8,1873.2
+"M-2021-2022-1-002-M",2021-09-04,"2021-2022",2021,"T-002-T","Aston Villa Women","T-014-T","Leicester City Women",741,9,"Saturday",1,1,,
+"M-2021-2022-1-003-M",2021-09-04,"2021-2022",2021,"T-013-T","Everton Women","T-020-T","Manchester City Women",5998,9,"Saturday",1,1.4,2.6,440.6
+"M-2021-2022-1-004-M",2021-09-04,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-003-T","Birmingham City Women",4681,9,"Saturday",1,0.6,0.4,8226.4
+"M-2021-2022-1-005-M",2021-09-05,"2021-2022",2021,"T-001-T","Arsenal Women","T-008-T","Chelsea Women",8705,9,"Sunday",1,2.6,2.6,2412
+"M-2021-2022-1-006-M",2021-09-05,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-030-T","West Ham United Women",2264,9,"Sunday",1,1.2,0.6,991.6
+"M-2021-2022-1-007-M",2021-09-11,"2021-2022",2021,"T-030-T","West Ham United Women","T-002-T","Aston Villa Women",1106,9,"Saturday",1,0.4,1.4,1785.2
+"M-2021-2022-1-008-M",2021-09-12,"2021-2022",2021,"T-003-T","Birmingham City Women","T-005-T","Brighton and Hove Albion Women",525,9,"Sunday",1,0.4,1.8,875
+"M-2021-2022-1-009-M",2021-09-12,"2021-2022",2021,"T-008-T","Chelsea Women","T-013-T","Everton Women",2379,9,"Sunday",1,2,0.8,2884.8
+"M-2021-2022-1-010-M",2021-09-12,"2021-2022",2021,"T-014-T","Leicester City Women","T-021-T","Manchester United Women",4473,9,"Sunday",1,0,2.4,
+"M-2021-2022-1-011-M",2021-09-12,"2021-2022",2021,"T-020-T","Manchester City Women","T-028-T","Tottenham Hotspur Women",1126,9,"Sunday",1,2.6,1.2,2183.6
+"M-2021-2022-1-012-M",2021-09-12,"2021-2022",2021,"T-023-T","Reading Women","T-001-T","Arsenal Women",1127,9,"Sunday",1,0.8,2.6,844
+"M-2021-2022-1-013-M",2021-09-25,"2021-2022",2021,"T-013-T","Everton Women","T-003-T","Birmingham City Women",605,9,"Saturday",1,0.2,0.2,1564.6
+"M-2021-2022-1-014-M",2021-09-26,"2021-2022",2021,"T-001-T","Arsenal Women","T-020-T","Manchester City Women",2061,9,"Sunday",1,2.6,2,3668.2
+"M-2021-2022-1-015-M",2021-09-26,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-002-T","Aston Villa Women",1104,9,"Sunday",1,1.8,1.4,1255
+"M-2021-2022-1-016-M",2021-09-26,"2021-2022",2021,"T-021-T","Manchester United Women","T-008-T","Chelsea Women",2197,9,"Sunday",1,3,2,1896
+"M-2021-2022-1-017-M",2021-09-26,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-023-T","Reading Women",621,9,"Sunday",1,1.8,0.8,1510.2
+"M-2021-2022-1-018-M",2021-09-26,"2021-2022",2021,"T-030-T","West Ham United Women","T-014-T","Leicester City Women",1128,9,"Sunday",1,0.4,0,1582
+"M-2021-2022-1-019-M",2021-10-02,"2021-2022",2021,"T-002-T","Aston Villa Women","T-001-T","Arsenal Women",4780,10,"Saturday",1,1.8,2.6,741
+"M-2021-2022-1-020-M",2021-10-02,"2021-2022",2021,"T-008-T","Chelsea Women","T-005-T","Brighton and Hove Albion Women",2480,10,"Saturday",1,2.4,1.8,2661
+"M-2021-2022-1-021-M",2021-10-03,"2021-2022",2021,"T-003-T","Birmingham City Women","T-021-T","Manchester United Women",650,10,"Sunday",1,0,2.4,768.8
+"M-2021-2022-1-022-M",2021-10-03,"2021-2022",2021,"T-014-T","Leicester City Women","T-028-T","Tottenham Hotspur Women",2137,10,"Sunday",1,0,2.4,4473
+"M-2021-2022-1-023-M",2021-10-03,"2021-2022",2021,"T-020-T","Manchester City Women","T-030-T","West Ham United Women",1298,10,"Sunday",1,1.8,1,2174.2
+"M-2021-2022-1-024-M",2021-10-03,"2021-2022",2021,"T-023-T","Reading Women","T-013-T","Everton Women",740,10,"Sunday",1,0.6,0.6,880.8
+"M-2021-2022-1-025-M",2021-10-09,"2021-2022",2021,"T-021-T","Manchester United Women","T-020-T","Manchester City Women",3797,10,"Saturday",1,2.4,1.2,1994
+"M-2021-2022-1-026-M",2021-10-10,"2021-2022",2021,"T-001-T","Arsenal Women","T-013-T","Everton Women",2165,10,"Sunday",1,2.6,1.2,3677
+"M-2021-2022-1-027-M",2021-10-10,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-028-T","Tottenham Hotspur Women",1353,10,"Sunday",1,1.8,3,1213.4
+"M-2021-2022-1-028-M",2021-10-10,"2021-2022",2021,"T-008-T","Chelsea Women","T-014-T","Leicester City Women",5114,10,"Sunday",1,2.4,0,2591.4
+"M-2021-2022-1-029-M",2021-10-10,"2021-2022",2021,"T-023-T","Reading Women","T-002-T","Aston Villa Women",578,10,"Sunday",1,0,1.6,885.8
+"M-2021-2022-1-030-M",2021-10-10,"2021-2022",2021,"T-030-T","West Ham United Women","T-003-T","Birmingham City Women",1142,10,"Sunday",1,1.4,0,1529.2
+"M-2021-2022-1-031-M",2021-11-06,"2021-2022",2021,"T-002-T","Aston Villa Women","T-008-T","Chelsea Women",715,11,"Saturday",1,1.4,2.4,2760.5
+"M-2021-2022-1-032-M",2021-11-06,"2021-2022",2021,"T-013-T","Everton Women","T-005-T","Brighton and Hove Albion Women",502,11,"Saturday",1,1.2,1.8,1619.4
+"M-2021-2022-1-033-M",2021-11-07,"2021-2022",2021,"T-001-T","Arsenal Women","T-030-T","West Ham United Women",1736,11,"Sunday",1,3,1.6,3807.4
+"M-2021-2022-1-034-M",2021-11-07,"2021-2022",2021,"T-003-T","Birmingham City Women","T-023-T","Reading Women",298,11,"Sunday",1,0.2,0.6,667
+"M-2021-2022-1-035-M",2021-11-07,"2021-2022",2021,"T-014-T","Leicester City Women","T-020-T","Manchester City Women",2464,11,"Sunday",1,0,0.8,3305
+"M-2021-2022-1-036-M",2021-11-07,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-021-T","Manchester United Women",1308,11,"Sunday",1,2.4,2,1520.2
+"M-2021-2022-1-037-M",2021-11-13,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-001-T","Arsenal Women",2896,11,"Saturday",1,2,3,1570.6
+"M-2021-2022-1-038-M",2021-11-14,"2021-2022",2021,"T-003-T","Birmingham City Women","T-002-T","Aston Villa Women",1386,11,"Sunday",1,0.2,0.8,665.8
+"M-2021-2022-1-039-M",2021-11-14,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-014-T","Leicester City Women",3566,11,"Sunday",1,1.8,0,1318
+"M-2021-2022-1-040-M",2021-11-14,"2021-2022",2021,"T-013-T","Everton Women","T-021-T","Manchester United Women",840,11,"Sunday",1,1.2,1.6,1689.8
+"M-2021-2022-1-041-M",2021-11-14,"2021-2022",2021,"T-020-T","Manchester City Women","T-008-T","Chelsea Women",3174,11,"Sunday",1,0.8,3,2097.6
+"M-2021-2022-1-042-M",2021-11-14,"2021-2022",2021,"T-030-T","West Ham United Women","T-023-T","Reading Women",1496,11,"Sunday",1,1.6,1.2,1410.4
+"M-2021-2022-1-043-M",2021-11-20,"2021-2022",2021,"T-020-T","Manchester City Women","T-002-T","Aston Villa Women",1098,11,"Saturday",1,0.8,1.2,1999.6
+"M-2021-2022-1-044-M",2021-11-21,"2021-2022",2021,"T-008-T","Chelsea Women","T-003-T","Birmingham City Women",2704,11,"Sunday",1,3,0.2,3041
+"M-2021-2022-1-045-M",2021-11-21,"2021-2022",2021,"T-014-T","Leicester City Women","T-013-T","Everton Women",685,11,"Sunday",1,0,1.4,3024.66666666667
+"M-2021-2022-1-046-M",2021-11-21,"2021-2022",2021,"T-021-T","Manchester United Women","T-001-T","Arsenal Women",2186,11,"Sunday",1,1.2,2.6,2392.4
+"M-2021-2022-1-047-M",2021-11-21,"2021-2022",2021,"T-023-T","Reading Women","T-005-T","Brighton and Hove Albion Women",733,11,"Sunday",1,1.4,1.8,854.8
+"M-2021-2022-1-048-M",2021-11-21,"2021-2022",2021,"T-030-T","West Ham United Women","T-028-T","Tottenham Hotspur Women",1242,11,"Sunday",1,1.6,1.6,1349.8
+"M-2021-2022-1-049-M",2021-12-11,"2021-2022",2021,"T-023-T","Reading Women","T-008-T","Chelsea Women",742,12,"Saturday",1,2,3,750.2
+"M-2021-2022-1-050-M",2021-12-12,"2021-2022",2021,"T-001-T","Arsenal Women","T-014-T","Leicester City Women",1316,12,"Sunday",1,2.6,0,3733.4
+"M-2021-2022-1-051-M",2021-12-12,"2021-2022",2021,"T-002-T","Aston Villa Women","T-028-T","Tottenham Hotspur Women",385,12,"Sunday",1,0.6,1,2078.66666666667
+"M-2021-2022-1-052-M",2021-12-12,"2021-2022",2021,"T-003-T","Birmingham City Women","T-020-T","Manchester City Women",812,12,"Sunday",1,0.2,1.4,703.6
+"M-2021-2022-1-053-M",2021-12-12,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-021-T","Manchester United Women",1776,12,"Sunday",1,1.8,1.2,1850.2
+"M-2021-2022-1-054-M",2021-12-12,"2021-2022",2021,"T-013-T","Everton Women","T-030-T","West Ham United Women",432,12,"Sunday",1,1.4,1.6,1767.6
+"M-2021-2022-1-055-M",2021-12-19,"2021-2022",2021,"T-014-T","Leicester City Women","T-003-T","Birmingham City Women",2124,12,"Sunday",1,0,0.2,2439.75
+"M-2021-2022-1-056-M",2021-12-19,"2021-2022",2021,"T-021-T","Manchester United Women","T-002-T","Aston Villa Women",1001,12,"Sunday",1,1.2,0.6,2425.4
+"M-2021-2022-1-057-M",2021-12-19,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-013-T","Everton Women",576,12,"Sunday",1,1,1,1978.8
+"M-2021-2022-1-058-M",2022-01-09,"2021-2022",2021,"T-003-T","Birmingham City Women","T-001-T","Arsenal Women",582,1,"Sunday",1,0,2.6,734.2
+"M-2021-2022-1-059-M",2022-01-09,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-020-T","Manchester City Women",1345,1,"Sunday",1,1.8,2,2012.6
+"M-2021-2022-1-060-M",2022-01-09,"2021-2022",2021,"T-023-T","Reading Women","T-014-T","Leicester City Women",501,1,"Sunday",1,2.6,0.6,784
+"M-2021-2022-1-061-M",2022-01-15,"2021-2022",2021,"T-002-T","Aston Villa Women","T-020-T","Manchester City Women",483,1,"Saturday",1,0.6,2.4,1655.25
+"M-2021-2022-1-062-M",2022-01-15,"2021-2022",2021,"T-021-T","Manchester United Women","T-003-T","Birmingham City Women",1015,1,"Saturday",1,1.6,0.6,2258.4
+"M-2021-2022-1-063-M",2022-01-16,"2021-2022",2021,"T-014-T","Leicester City Women","T-005-T","Brighton and Hove Albion Women",1667,1,"Sunday",1,0.6,1.2,2376.6
+"M-2021-2022-1-064-M",2022-01-16,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-030-T","West Ham United Women",678,1,"Sunday",1,1.6,1.2,2016.4
+"M-2021-2022-1-065-M",2022-01-23,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-008-T","Chelsea Women",1743,1,"Sunday",1,0.6,2.4,1828.8
+"M-2021-2022-1-066-M",2022-01-23,"2021-2022",2021,"T-014-T","Leicester City Women","T-002-T","Aston Villa Women",616,1,"Sunday",1,1.2,0.6,1815.4
+"M-2021-2022-1-067-M",2022-01-23,"2021-2022",2021,"T-020-T","Manchester City Women","T-001-T","Arsenal Women",2355,1,"Sunday",1,2.4,2,2047.6
+"M-2021-2022-1-068-M",2022-01-23,"2021-2022",2021,"T-021-T","Manchester United Women","T-028-T","Tottenham Hotspur Women",1519,1,"Sunday",1,2,1.6,2039.2
+"M-2021-2022-1-069-M",2022-01-23,"2021-2022",2021,"T-023-T","Reading Women","T-003-T","Birmingham City Women",552,1,"Sunday",1,2.6,0.6,658.8
+"M-2021-2022-1-070-M",2022-01-23,"2021-2022",2021,"T-030-T","West Ham United Women","T-013-T","Everton Women",1372,1,"Sunday",1,1.2,1,1222.8
+"M-2021-2022-1-071-M",2022-01-26,"2021-2022",2021,"T-008-T","Chelsea Women","T-030-T","West Ham United Women",2554,1,"Wednesday",0,2,1.8,2921
+"M-2021-2022-1-072-M",2022-01-27,"2021-2022",2021,"T-001-T","Arsenal Women","T-005-T","Brighton and Hove Albion Women",1617,1,"Thursday",0,1.6,0.2,3196.6
+"M-2021-2022-1-073-M",2022-02-05,"2021-2022",2021,"T-001-T","Arsenal Women","T-021-T","Manchester United Women",2385,2,"Saturday",1,2,2.4,1779
+"M-2021-2022-1-074-M",2022-02-06,"2021-2022",2021,"T-002-T","Aston Villa Women","T-030-T","West Ham United Women",334,2,"Sunday",1,0.6,1.6,1420.8
+"M-2021-2022-1-075-M",2022-02-06,"2021-2022",2021,"T-003-T","Birmingham City Women","T-014-T","Leicester City Women",810,2,"Sunday",1,0.6,1.2,745.6
+"M-2021-2022-1-076-M",2022-02-06,"2021-2022",2021,"T-008-T","Chelsea Women","T-020-T","Manchester City Women",3321,2,"Sunday",1,2,2.6,3046.2
+"M-2021-2022-1-077-M",2022-02-06,"2021-2022",2021,"T-013-T","Everton Women","T-023-T","Reading Women",242,2,"Sunday",1,1,2.6,1675.4
+"M-2021-2022-1-078-M",2022-02-06,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-005-T","Brighton and Hove Albion Women",557,2,"Sunday",1,1.4,0.2,1215.8
+"M-2021-2022-1-079-M",2022-02-11,"2021-2022",2021,"T-008-T","Chelsea Women","T-001-T","Arsenal Women",3330,2,"Friday",0,2,1.6,3234.6
+"M-2021-2022-1-080-M",2022-02-13,"2021-2022",2021,"T-003-T","Birmingham City Women","T-028-T","Tottenham Hotspur Women",487,2,"Sunday",1,0.6,2,777.6
+"M-2021-2022-1-081-M",2022-02-13,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-023-T","Reading Women",1159,2,"Sunday",1,0.2,3,1956.6
+"M-2021-2022-1-082-M",2022-02-13,"2021-2022",2021,"T-013-T","Everton Women","T-002-T","Aston Villa Women",419,2,"Sunday",1,0.8,0.6,524.2
+"M-2021-2022-1-083-M",2022-02-13,"2021-2022",2021,"T-014-T","Leicester City Women","T-030-T","West Ham United Women",551,2,"Sunday",1,1.8,1.6,1511.2
+"M-2021-2022-1-084-M",2022-02-13,"2021-2022",2021,"T-020-T","Manchester City Women","T-021-T","Manchester United Women",5317,2,"Sunday",1,2,2.6,1810.2
+"M-2021-2022-1-085-M",2022-03-02,"2021-2022",2021,"T-001-T","Arsenal Women","T-023-T","Reading Women",1554,3,"Wednesday",0,1.2,2.4,1843.8
+"M-2021-2022-1-086-M",2022-03-02,"2021-2022",2021,"T-002-T","Aston Villa Women","T-013-T","Everton Women",324,3,"Wednesday",0,1.2,0.2,1339.4
+"M-2021-2022-1-087-M",2022-03-05,"2021-2022",2021,"T-002-T","Aston Villa Women","T-005-T","Brighton and Hove Albion Women",496,3,"Saturday",1,1.2,0.8,448.2
+"M-2021-2022-1-088-M",2022-03-05,"2021-2022",2021,"T-021-T","Manchester United Women","T-014-T","Leicester City Women",1103,3,"Saturday",1,2,1.8,1903.6
+"M-2021-2022-1-089-M",2022-03-06,"2021-2022",2021,"T-001-T","Arsenal Women","T-003-T","Birmingham City Women",1700,3,"Sunday",1,1.8,0.6,1721.6
+"M-2021-2022-1-090-M",2022-03-06,"2021-2022",2021,"T-023-T","Reading Women","T-028-T","Tottenham Hotspur Women",960,3,"Sunday",1,1.8,2,621.2
+"M-2021-2022-1-091-M",2022-03-10,"2021-2022",2021,"T-030-T","West Ham United Women","T-008-T","Chelsea Women",1735,3,"Thursday",0,1.4,1.6,1276
+"M-2021-2022-1-092-M",2022-03-12,"2021-2022",2021,"T-013-T","Everton Women","T-014-T","Leicester City Women",574,3,"Saturday",1,0.6,1.8,487
+"M-2021-2022-1-093-M",2022-03-12,"2021-2022",2021,"T-023-T","Reading Women","T-021-T","Manchester United Women",1371,3,"Saturday",1,1.4,2,697.6
+"M-2021-2022-1-094-M",2022-03-13,"2021-2022",2021,"T-003-T","Birmingham City Women","T-030-T","West Ham United Women",587,3,"Sunday",1,0,1.2,815.4
+"M-2021-2022-1-095-M",2022-03-13,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-001-T","Arsenal Women",2535,3,"Sunday",1,1.4,2.2,1917.8
+"M-2021-2022-1-096-M",2022-03-13,"2021-2022",2021,"T-008-T","Chelsea Women","T-002-T","Aston Villa Women",2655,3,"Sunday",1,2.2,1.2,3404.6
+"M-2021-2022-1-097-M",2022-03-13,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-020-T","Manchester City Women",1303,3,"Sunday",1,1.6,2,1203
+"M-2021-2022-1-098-M",2022-03-16,"2021-2022",2021,"T-013-T","Everton Women","T-008-T","Chelsea Women",574,3,"Wednesday",0,1.2,2.6,501.4
+"M-2021-2022-1-099-M",2022-03-16,"2021-2022",2021,"T-020-T","Manchester City Women","T-023-T","Reading Women",1126,3,"Wednesday",0,2,0.8,2648.4
+"M-2021-2022-1-100-M",2022-03-16,"2021-2022",2021,"T-030-T","West Ham United Women","T-021-T","Manchester United Women",1425,3,"Wednesday",0,1.2,2,1397.4
+"M-2021-2022-1-101-M",2022-03-23,"2021-2022",2021,"T-020-T","Manchester City Women","T-013-T","Everton Women",1119,3,"Wednesday",0,2,1.2,2614
+"M-2021-2022-1-102-M",2022-03-26,"2021-2022",2021,"T-002-T","Aston Villa Women","T-023-T","Reading Women",461,3,"Saturday",1,0.6,0.2,404.4
+"M-2021-2022-1-103-M",2022-03-27,"2021-2022",2021,"T-014-T","Leicester City Women","T-008-T","Chelsea Women",2278,3,"Sunday",1,1.2,2.6,1128.6
+"M-2021-2022-1-104-M",2022-03-27,"2021-2022",2021,"T-021-T","Manchester United Women","T-013-T","Everton Women",20241,3,"Sunday",1,1.6,1.2,1364.8
+"M-2021-2022-1-105-M",2022-03-27,"2021-2022",2021,"T-030-T","West Ham United Women","T-005-T","Brighton and Hove Albion Women",1411,3,"Sunday",1,1.4,1.2,1454
+"M-2021-2022-1-106-M",2022-04-01,"2021-2022",2021,"T-003-T","Birmingham City Women","T-013-T","Everton Women",537,4,"Friday",0,0,1.2,655.6
+"M-2021-2022-1-107-M",2022-04-02,"2021-2022",2021,"T-030-T","West Ham United Women","T-020-T","Manchester City Women",1475,4,"Saturday",1,0.8,2.4,1437
+"M-2021-2022-1-108-M",2022-04-03,"2021-2022",2021,"T-008-T","Chelsea Women","T-023-T","Reading Women",2485,4,"Sunday",1,2.6,0.4,2912.8
+"M-2021-2022-1-109-M",2022-04-03,"2021-2022",2021,"T-014-T","Leicester City Women","T-001-T","Arsenal Women",2158,4,"Sunday",1,1.2,2.2,1447.2
+"M-2021-2022-1-110-M",2022-04-03,"2021-2022",2021,"T-021-T","Manchester United Women","T-005-T","Brighton and Hove Albion Women",1524,4,"Sunday",1,2,1.8,4975.8
+"M-2021-2022-1-111-M",2022-04-03,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-002-T","Aston Villa Women",508,4,"Sunday",1,1.4,0.8,1202
+"M-2021-2022-1-112-M",2022-04-23,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-003-T","Birmingham City Women",1206,4,"Saturday",1,1.8,0.2,1711.6
+"M-2021-2022-1-113-M",2022-04-24,"2021-2022",2021,"T-002-T","Aston Villa Women","T-021-T","Manchester United Women",941,4,"Sunday",1,0.8,2.6,419.6
+"M-2021-2022-1-114-M",2022-04-24,"2021-2022",2021,"T-013-T","Everton Women","T-001-T","Arsenal Women",583,4,"Sunday",1,0.8,2.6,448.2
+"M-2021-2022-1-115-M",2022-04-24,"2021-2022",2021,"T-020-T","Manchester City Women","T-014-T","Leicester City Women",1895,4,"Sunday",1,3,0.6,2203
+"M-2021-2022-1-116-M",2022-04-24,"2021-2022",2021,"T-023-T","Reading Women","T-030-T","West Ham United Women",600,4,"Sunday",1,0.4,0.8,825.2
+"M-2021-2022-1-117-M",2022-04-24,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-008-T","Chelsea Women",2161,4,"Sunday",1,1.4,3,724.4
+"M-2021-2022-1-118-M",2022-04-28,"2021-2022",2021,"T-008-T","Chelsea Women","T-028-T","Tottenham Hotspur Women",3660,4,"Thursday",0,3,0.8,2869
+"M-2021-2022-1-119-M",2022-04-30,"2021-2022",2021,"T-020-T","Manchester City Women","T-005-T","Brighton and Hove Albion Women",1377,4,"Saturday",1,3,1.2,2362.4
+"M-2021-2022-1-120-M",2022-05-01,"2021-2022",2021,"T-001-T","Arsenal Women","T-002-T","Aston Villa Women",2305,5,"Sunday",1,3,1,1714.4
+"M-2021-2022-1-121-M",2022-05-01,"2021-2022",2021,"T-003-T","Birmingham City Women","T-008-T","Chelsea Women",1429,5,"Sunday",1,0.8,3,600.6
+"M-2021-2022-1-122-M",2022-05-01,"2021-2022",2021,"T-013-T","Everton Women","T-028-T","Tottenham Hotspur Women",462,5,"Sunday",1,0.2,0.2,478.4
+"M-2021-2022-1-123-M",2022-05-01,"2021-2022",2021,"T-014-T","Leicester City Women","T-023-T","Reading Women",2244,5,"Sunday",1,0,0.2,1454
+"M-2021-2022-1-124-M",2022-05-01,"2021-2022",2021,"T-021-T","Manchester United Women","T-030-T","West Ham United Women",2546,5,"Sunday",1,2.2,1.4,5080.4
+"M-2021-2022-1-125-M",2022-05-04,"2021-2022",2021,"T-001-T","Arsenal Women","T-028-T","Tottenham Hotspur Women",12800,5,"Wednesday",0,3,0.2,1912.2
+"M-2021-2022-1-126-M",2022-05-04,"2021-2022",2021,"T-020-T","Manchester City Women","T-003-T","Birmingham City Women",1207,5,"Wednesday",0,3,0.8,2166.8
+"M-2021-2022-1-127-M",2022-05-08,"2021-2022",2021,"T-002-T","Aston Villa Women","T-003-T","Birmingham City Women",8367,5,"Sunday",1,1,0.8,511.2
+"M-2021-2022-1-128-M",2022-05-08,"2021-2022",2021,"T-005-T","Brighton and Hove Albion Women","T-013-T","Everton Women",1371,5,"Sunday",1,0.6,0.4,1597.6
+"M-2021-2022-1-129-M",2022-05-08,"2021-2022",2021,"T-008-T","Chelsea Women","T-021-T","Manchester United Women",4378,5,"Sunday",1,3,2.2,3090.2
+"M-2021-2022-1-130-M",2022-05-08,"2021-2022",2021,"T-023-T","Reading Women","T-020-T","Manchester City Women",1200,5,"Sunday",1,0.4,3,796.8
+"M-2021-2022-1-131-M",2022-05-08,"2021-2022",2021,"T-028-T","Tottenham Hotspur Women","T-014-T","Leicester City Women",3994,5,"Sunday",1,0.2,0.2,1041.4
+"M-2021-2022-1-132-M",2022-05-08,"2021-2022",2021,"T-030-T","West Ham United Women","T-001-T","Arsenal Women",2585,5,"Sunday",1,0.8,3,1483.6
+"M-2022-2023-1-001-M",2022-09-16,"2022-2023",2022,"T-001-T","Arsenal Women","T-005-T","Brighton and Hove Albion Women",3238,9,"Friday",0,3,0.8,4148.8
+"M-2022-2023-1-002-M",2022-09-17,"2022-2023",2022,"T-021-T","Manchester United Women","T-023-T","Reading Women",7315,9,"Saturday",1,2,0.4,5386.6
+"M-2022-2023-1-003-M",2022-09-18,"2022-2023",2022,"T-002-T","Aston Villa Women","T-020-T","Manchester City Women",6785,9,"Sunday",1,1,3,2117.8
+"M-2022-2023-1-004-M",2022-09-18,"2022-2023",2022,"T-014-T","Leicester City Women","T-028-T","Tottenham Hotspur Women",2868,9,"Sunday",1,0.2,0.8,1569.4
+"M-2022-2023-1-005-M",2022-09-18,"2022-2023",2022,"T-017-T","Liverpool Women","T-008-T","Chelsea Women",3006,9,"Sunday",1,0.8,3,5237.8
+"M-2022-2023-1-006-M",2022-09-18,"2022-2023",2022,"T-030-T","West Ham United Women","T-013-T","Everton Women",1118,9,"Sunday",1,0.6,0.6,1726.2
+"M-2022-2023-1-007-M",2022-09-24,"2022-2023",2022,"T-001-T","Arsenal Women","T-028-T","Tottenham Hotspur Women",47367,9,"Saturday",1,3,1.4,4319.4
+"M-2022-2023-1-008-M",2022-09-25,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-023-T","Reading Women",5220,9,"Sunday",1,0.2,0.2,1602.8
+"M-2022-2023-1-009-M",2022-09-25,"2022-2023",2022,"T-008-T","Chelsea Women","T-020-T","Manchester City Women",4403,9,"Sunday",1,2.4,2.4,3301.6
+"M-2022-2023-1-010-M",2022-09-25,"2022-2023",2022,"T-014-T","Leicester City Women","T-002-T","Aston Villa Women",2713,9,"Sunday",1,0.2,1.4,2019.8
+"M-2022-2023-1-011-M",2022-09-25,"2022-2023",2022,"T-017-T","Liverpool Women","T-013-T","Everton Women",27574,9,"Sunday",1,1.2,0.6,5654.2
+"M-2022-2023-1-012-M",2022-09-25,"2022-2023",2022,"T-030-T","West Ham United Women","T-021-T","Manchester United Women",2104,9,"Sunday",1,1.2,2,1602.8
+"M-2022-2023-1-013-M",2022-09-28,"2022-2023",2022,"T-008-T","Chelsea Women","T-030-T","West Ham United Women",2842,9,"Wednesday",0,2.4,1.2,3516.2
+"M-2022-2023-1-014-M",2022-09-29,"2022-2023",2022,"T-013-T","Everton Women","T-014-T","Leicester City Women",724,9,"Thursday",0,1,0.2,522.4
+"M-2022-2023-1-015-M",2022-10-15,"2022-2023",2022,"T-002-T","Aston Villa Women","T-030-T","West Ham United Women",1753,10,"Saturday",1,1.4,0.6,3410
+"M-2022-2023-1-016-M",2022-10-16,"2022-2023",2022,"T-013-T","Everton Women","T-008-T","Chelsea Women",1668,10,"Sunday",1,1.6,2.4,583.4
+"M-2022-2023-1-017-M",2022-10-16,"2022-2023",2022,"T-020-T","Manchester City Women","T-014-T","Leicester City Women",2853,10,"Sunday",1,1.8,0.2,1344.8
+"M-2022-2023-1-018-M",2022-10-16,"2022-2023",2022,"T-021-T","Manchester United Women","T-005-T","Brighton and Hove Albion Women",3685,10,"Sunday",1,2,0.8,6545.8
+"M-2022-2023-1-019-M",2022-10-16,"2022-2023",2022,"T-023-T","Reading Women","T-001-T","Arsenal Women",3660,10,"Sunday",1,0.2,3,936.6
+"M-2022-2023-1-020-M",2022-10-16,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-017-T","Liverpool Women",2105,10,"Sunday",1,1.4,1.2,1704.6
+"M-2022-2023-1-021-M",2022-10-22,"2022-2023",2022,"T-002-T","Aston Villa Women","T-013-T","Everton Women",1636,10,"Saturday",1,1.2,1.4,3661.4
+"M-2022-2023-1-022-M",2022-10-22,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-020-T","Manchester City Women",1888,10,"Saturday",1,1.8,1.8,2014.2
+"M-2022-2023-1-023-M",2022-10-23,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-008-T","Chelsea Women",3626,10,"Sunday",1,0.8,2.4,2298.2
+"M-2022-2023-1-024-M",2022-10-23,"2022-2023",2022,"T-014-T","Leicester City Women","T-021-T","Manchester United Women",4007,10,"Sunday",1,0,2.4,2452.2
+"M-2022-2023-1-025-M",2022-10-23,"2022-2023",2022,"T-017-T","Liverpool Women","T-001-T","Arsenal Women",3348,10,"Sunday",1,0.6,3,6469
+"M-2022-2023-1-026-M",2022-10-23,"2022-2023",2022,"T-030-T","West Ham United Women","T-023-T","Reading Women",1041,10,"Sunday",1,1.2,0.2,1738.6
+"M-2022-2023-1-027-M",2022-10-30,"2022-2023",2022,"T-001-T","Arsenal Women","T-030-T","West Ham United Women",3988,10,"Sunday",1,3,1.8,13482
+"M-2022-2023-1-028-M",2022-10-30,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-028-T","Tottenham Hotspur Women",2514,10,"Sunday",1,0.8,1.8,2791.6
+"M-2022-2023-1-029-M",2022-10-30,"2022-2023",2022,"T-008-T","Chelsea Women","T-002-T","Aston Villa Women",4373,10,"Sunday",1,2.4,1.2,3553.6
+"M-2022-2023-1-030-M",2022-10-30,"2022-2023",2022,"T-013-T","Everton Women","T-021-T","Manchester United Women",1752,10,"Sunday",1,1.8,2.4,802.2
+"M-2022-2023-1-031-M",2022-10-30,"2022-2023",2022,"T-020-T","Manchester City Women","T-017-T","Liverpool Women",4002,10,"Sunday",1,1.8,0.6,1690.2
+"M-2022-2023-1-032-M",2022-10-30,"2022-2023",2022,"T-023-T","Reading Women","T-014-T","Leicester City Women",1559,10,"Sunday",1,0,0,1558.2
+"M-2022-2023-1-033-M",2022-11-06,"2022-2023",2022,"T-014-T","Leicester City Women","T-001-T","Arsenal Women",3590,11,"Sunday",1,0,3,2798
+"M-2022-2023-1-034-M",2022-11-06,"2022-2023",2022,"T-017-T","Liverpool Women","T-002-T","Aston Villa Women",1719,11,"Sunday",1,0.6,1.2,7025.6
+"M-2022-2023-1-035-M",2022-11-06,"2022-2023",2022,"T-021-T","Manchester United Women","T-008-T","Chelsea Women",6186,11,"Sunday",1,3,3,7062.2
+"M-2022-2023-1-036-M",2022-11-06,"2022-2023",2022,"T-023-T","Reading Women","T-020-T","Manchester City Women",1911,11,"Sunday",1,0.6,1.8,1678
+"M-2022-2023-1-037-M",2022-11-06,"2022-2023",2022,"T-030-T","West Ham United Women","T-005-T","Brighton and Hove Albion Women",1129,11,"Sunday",1,1.2,0.6,1664.6
+"M-2022-2023-1-038-M",2022-11-19,"2022-2023",2022,"T-001-T","Arsenal Women","T-021-T","Manchester United Women",40604,11,"Saturday",1,3,2.4,13939.6
+"M-2022-2023-1-039-M",2022-11-19,"2022-2023",2022,"T-013-T","Everton Women","T-020-T","Manchester City Women",960,11,"Saturday",1,1.8,2.4,1037.8
+"M-2022-2023-1-040-M",2022-11-20,"2022-2023",2022,"T-002-T","Aston Villa Women","T-023-T","Reading Women",4566,11,"Sunday",1,1.2,0.6,3896.4
+"M-2022-2023-1-041-M",2022-11-20,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-017-T","Liverpool Women",2980,11,"Sunday",1,1.2,0,2787.4
+"M-2022-2023-1-042-M",2022-11-20,"2022-2023",2022,"T-008-T","Chelsea Women","T-028-T","Tottenham Hotspur Women",38350,11,"Sunday",1,3,1.8,3931.2
+"M-2022-2023-1-043-M",2022-11-20,"2022-2023",2022,"T-030-T","West Ham United Women","T-014-T","Leicester City Women",1038,11,"Sunday",1,1.2,0,1595.4
+"M-2022-2023-1-044-M",2022-11-24,"2022-2023",2022,"T-023-T","Reading Women","T-017-T","Liverpool Women",1479,11,"Thursday",0,0.6,0.2,1786
+"M-2022-2023-1-045-M",2022-12-03,"2022-2023",2022,"T-001-T","Arsenal Women","T-013-T","Everton Women",3935,12,"Saturday",1,2.4,1.2,21599.4
+"M-2022-2023-1-046-M",2022-12-03,"2022-2023",2022,"T-014-T","Leicester City Women","T-008-T","Chelsea Women",3023,12,"Saturday",1,0,3,3084.4
+"M-2022-2023-1-047-M",2022-12-03,"2022-2023",2022,"T-021-T","Manchester United Women","T-002-T","Aston Villa Women",30196,12,"Saturday",1,2.4,1.2,4251.2
+"M-2022-2023-1-048-M",2022-12-04,"2022-2023",2022,"T-017-T","Liverpool Women","T-030-T","West Ham United Women",1075,12,"Sunday",1,0.4,1.8,7261.4
+"M-2022-2023-1-049-M",2022-12-04,"2022-2023",2022,"T-020-T","Manchester City Women","T-005-T","Brighton and Hove Albion Women",1696,12,"Sunday",1,3,0.8,2266.8
+"M-2022-2023-1-050-M",2022-12-04,"2022-2023",2022,"T-023-T","Reading Women","T-028-T","Tottenham Hotspur Women",1052,12,"Sunday",1,0.8,1.2,1961.8
+"M-2022-2023-1-051-M",2022-12-11,"2022-2023",2022,"T-002-T","Aston Villa Women","T-001-T","Arsenal Women",6013,12,"Sunday",1,1.2,2.4,4621.4
+"M-2022-2023-1-052-M",2022-12-11,"2022-2023",2022,"T-008-T","Chelsea Women","T-023-T","Reading Women",1184,12,"Sunday",1,3,1.4,10869.2
+"M-2022-2023-1-053-M",2022-12-11,"2022-2023",2022,"T-020-T","Manchester City Women","T-021-T","Manchester United Women",44259,12,"Sunday",1,3,2.4,2227
+"M-2022-2023-1-054-M",2022-12-11,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-030-T","West Ham United Women",1391,12,"Sunday",1,1.2,1.2,2131.2
+"M-2022-2023-1-055-M",2022-12-14,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-013-T","Everton Women",303,12,"Wednesday",0,0.6,0.6,2307.8
+"M-2022-2023-1-056-M",2023-01-14,"2022-2023",2022,"T-002-T","Aston Villa Women","T-028-T","Tottenham Hotspur Women",2049,1,"Saturday",1,1.2,0.6,4150.6
+"M-2022-2023-1-057-M",2023-01-15,"2022-2023",2022,"T-001-T","Arsenal Women","T-008-T","Chelsea Women",46881,1,"Sunday",1,2.4,3,19826.4
+"M-2022-2023-1-058-M",2023-01-15,"2022-2023",2022,"T-013-T","Everton Women","T-023-T","Reading Women",616,1,"Sunday",1,1.2,0.8,1113.2
+"M-2022-2023-1-059-M",2023-01-15,"2022-2023",2022,"T-014-T","Leicester City Women","T-005-T","Brighton and Hove Albion Women",2329,1,"Sunday",1,0,0.8,3240.2
+"M-2022-2023-1-060-M",2023-01-15,"2022-2023",2022,"T-021-T","Manchester United Women","T-017-T","Liverpool Women",7662,1,"Sunday",1,2,1,9985.6
+"M-2022-2023-1-061-M",2023-01-15,"2022-2023",2022,"T-030-T","West Ham United Women","T-020-T","Manchester City Women",1586,1,"Sunday",1,1.2,2.6,1286
+"M-2022-2023-1-062-M",2023-01-21,"2022-2023",2022,"T-020-T","Manchester City Women","T-002-T","Aston Villa Women",3306,1,"Saturday",1,2.6,1.8,10803.4
+"M-2022-2023-1-063-M",2023-01-22,"2022-2023",2022,"T-013-T","Everton Women","T-030-T","West Ham United Women",584,1,"Sunday",1,1.2,1.2,1144
+"M-2022-2023-1-064-M",2023-01-22,"2022-2023",2022,"T-023-T","Reading Women","T-021-T","Manchester United Women",5108,1,"Sunday",1,0.8,2,1932.2
+"M-2022-2023-1-065-M",2023-02-04,"2022-2023",2022,"T-002-T","Aston Villa Women","T-005-T","Brighton and Hove Albion Women",1365,2,"Saturday",1,1.4,0.8,3203.4
+"M-2022-2023-1-066-M",2023-02-04,"2022-2023",2022,"T-014-T","Leicester City Women","T-020-T","Manchester City Women",2815,2,"Saturday",1,0.6,2.2,3132.4
+"M-2022-2023-1-067-M",2023-02-05,"2022-2023",2022,"T-017-T","Liverpool Women","T-023-T","Reading Women",1608,2,"Sunday",1,1,0.8,7344.4
+"M-2022-2023-1-068-M",2023-02-05,"2022-2023",2022,"T-021-T","Manchester United Women","T-013-T","Everton Women",5040,2,"Sunday",1,2.6,1.8,11008.8
+"M-2022-2023-1-069-M",2023-02-05,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-008-T","Chelsea Women",1880,2,"Sunday",1,0,2.6,1936.2
+"M-2022-2023-1-070-M",2023-02-05,"2022-2023",2022,"T-030-T","West Ham United Women","T-001-T","Arsenal Women",2632,2,"Sunday",1,1.2,2,1379.6
+"M-2022-2023-1-071-M",2023-02-11,"2022-2023",2022,"T-020-T","Manchester City Women","T-001-T","Arsenal Women",4542,2,"Saturday",1,2.2,1.6,11223.2
+"M-2022-2023-1-072-M",2023-02-12,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-002-T","Aston Villa Women",2593,2,"Sunday",1,1,1,3142.2
+"M-2022-2023-1-073-M",2023-02-12,"2022-2023",2022,"T-017-T","Liverpool Women","T-014-T","Leicester City Women",1818,2,"Sunday",1,1.6,0.6,7064.8
+"M-2022-2023-1-074-M",2023-02-12,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-021-T","Manchester United Women",21940,2,"Sunday",1,0,2.2,1513.4
+"M-2022-2023-1-075-M",2023-03-05,"2022-2023",2022,"T-013-T","Everton Women","T-002-T","Aston Villa Women",805,3,"Sunday",1,2,1.6,1116
+"M-2022-2023-1-076-M",2023-03-05,"2022-2023",2022,"T-020-T","Manchester City Women","T-028-T","Tottenham Hotspur Women",3684,3,"Sunday",1,2.2,0,11561
+"M-2022-2023-1-077-M",2023-03-05,"2022-2023",2022,"T-021-T","Manchester United Women","T-014-T","Leicester City Women",3600,3,"Sunday",1,2.2,1.2,10553.8
+"M-2022-2023-1-078-M",2023-03-05,"2022-2023",2022,"T-023-T","Reading Women","T-030-T","West Ham United Women",1125,3,"Sunday",1,0.6,0.8,2221.8
+"M-2022-2023-1-079-M",2023-03-08,"2022-2023",2022,"T-001-T","Arsenal Women","T-017-T","Liverpool Women",3554,3,"Wednesday",0,1.6,1.4,28555
+"M-2022-2023-1-080-M",2023-03-08,"2022-2023",2022,"T-008-T","Chelsea Women","T-005-T","Brighton and Hove Albion Women",916,3,"Wednesday",0,2.6,0.4,10230.4
+"M-2022-2023-1-081-M",2023-03-12,"2022-2023",2022,"T-001-T","Arsenal Women","T-023-T","Reading Women",3964,3,"Sunday",1,1.6,0.6,19792.4
+"M-2022-2023-1-082-M",2023-03-12,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-020-T","Manchester City Women",3500,3,"Sunday",1,0.2,2.6,3386.6
+"M-2022-2023-1-083-M",2023-03-12,"2022-2023",2022,"T-008-T","Chelsea Women","T-021-T","Manchester United Women",3277,3,"Sunday",1,2.6,2.6,9533
+"M-2022-2023-1-084-M",2023-03-12,"2022-2023",2022,"T-014-T","Leicester City Women","T-013-T","Everton Women",1237,3,"Sunday",1,1.2,2,3152.8
+"M-2022-2023-1-085-M",2023-03-12,"2022-2023",2022,"T-017-T","Liverpool Women","T-028-T","Tottenham Hotspur Women",1971,3,"Sunday",1,1.2,0,1913.6
+"M-2022-2023-1-086-M",2023-03-12,"2022-2023",2022,"T-030-T","West Ham United Women","T-002-T","Aston Villa Women",1204,3,"Sunday",1,0.8,2.2,1485.2
+"M-2022-2023-1-087-M",2023-03-15,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-014-T","Leicester City Women",305,3,"Wednesday",0,0,1.4,5480.4
+"M-2022-2023-1-088-M",2023-03-24,"2022-2023",2022,"T-013-T","Everton Women","T-017-T","Liverpool Women",22161,3,"Friday",0,1.6,1.2,943.4
+"M-2022-2023-1-089-M",2023-03-25,"2022-2023",2022,"T-021-T","Manchester United Women","T-030-T","West Ham United Women",27919,3,"Saturday",1,2,0.2,10536.8
+"M-2022-2023-1-090-M",2023-03-25,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-001-T","Arsenal Women",3754,3,"Saturday",1,0.6,1.6,5163.8
+"M-2022-2023-1-091-M",2023-03-26,"2022-2023",2022,"T-002-T","Aston Villa Women","T-014-T","Leicester City Women",6489,3,"Sunday",1,2.2,0.8,3125.8
+"M-2022-2023-1-092-M",2023-03-26,"2022-2023",2022,"T-020-T","Manchester City Women","T-008-T","Chelsea Women",5222,3,"Sunday",1,2.6,2.6,11497.4
+"M-2022-2023-1-093-M",2023-03-26,"2022-2023",2022,"T-023-T","Reading Women","T-005-T","Brighton and Hove Albion Women",970,3,"Sunday",1,0.6,0.2,2135
+"M-2022-2023-1-094-M",2023-04-01,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-021-T","Manchester United Women",4375,4,"Saturday",1,0.4,2,3042.6
+"M-2022-2023-1-095-M",2023-04-02,"2022-2023",2022,"T-001-T","Arsenal Women","T-020-T","Manchester City Women",3980,4,"Sunday",1,2,3,19787.6
+"M-2022-2023-1-096-M",2023-04-02,"2022-2023",2022,"T-002-T","Aston Villa Women","T-008-T","Chelsea Women",3835,4,"Sunday",1,2.6,2,4096.4
+"M-2022-2023-1-097-M",2023-04-02,"2022-2023",2022,"T-013-T","Everton Women","T-028-T","Tottenham Hotspur Women",1542,4,"Sunday",1,1.2,0.6,5025.2
+"M-2022-2023-1-098-M",2023-04-02,"2022-2023",2022,"T-014-T","Leicester City Women","T-023-T","Reading Women",2527,4,"Sunday",1,0.8,0.8,2598.8
+"M-2022-2023-1-099-M",2023-04-02,"2022-2023",2022,"T-030-T","West Ham United Women","T-017-T","Liverpool Women",2014,4,"Sunday",1,0.2,1.4,1517.8
+"M-2022-2023-1-100-M",2023-04-19,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-013-T","Everton Women",2456,4,"Wednesday",0,0.2,1.2,3192.4
+"M-2022-2023-1-101-M",2023-04-19,"2022-2023",2022,"T-021-T","Manchester United Women","T-001-T","Arsenal Women",6658,4,"Wednesday",0,2.4,2.4,14883.4
+"M-2022-2023-1-102-M",2023-04-23,"2022-2023",2022,"T-017-T","Liverpool Women","T-005-T","Brighton and Hove Albion Women",1888,4,"Sunday",1,1,0.8,1638.2
+"M-2022-2023-1-103-M",2023-04-23,"2022-2023",2022,"T-020-T","Manchester City Women","T-030-T","West Ham United Women",2649,4,"Sunday",1,2.4,0.4,12202.6
+"M-2022-2023-1-104-M",2023-04-23,"2022-2023",2022,"T-023-T","Reading Women","T-013-T","Everton Women",1235,4,"Sunday",1,0.8,1,1946.8
+"M-2022-2023-1-105-M",2023-04-23,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-002-T","Aston Villa Women",1159,4,"Sunday",1,0.6,2.4,5636.4
+"M-2022-2023-1-106-M",2023-04-28,"2022-2023",2022,"T-002-T","Aston Villa Women","T-021-T","Manchester United Women",4176,4,"Friday",0,2,2.4,3950.2
+"M-2022-2023-1-107-M",2023-04-29,"2022-2023",2022,"T-014-T","Leicester City Women","T-017-T","Liverpool Women",4162,4,"Saturday",1,0.8,1.6,2386.2
+"M-2022-2023-1-108-M",2023-04-29,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-005-T","Brighton and Hove Albion Women",4194,4,"Saturday",1,0.8,0.8,5807.6
+"M-2022-2023-1-109-M",2023-04-30,"2022-2023",2022,"T-020-T","Manchester City Women","T-023-T","Reading Women",3102,4,"Sunday",1,2.4,0.8,3880.6
+"M-2022-2023-1-110-M",2023-05-03,"2022-2023",2022,"T-008-T","Chelsea Women","T-017-T","Liverpool Women",1664,5,"Wednesday",0,2.4,1.6,9620
+"M-2022-2023-1-111-M",2023-05-05,"2022-2023",2022,"T-001-T","Arsenal Women","T-014-T","Leicester City Women",3982,5,"Friday",0,2.4,1.4,12462.8
+"M-2022-2023-1-112-M",2023-05-07,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-030-T","West Ham United Women",2952,5,"Sunday",1,1,0.2,3180.8
+"M-2022-2023-1-113-M",2023-05-07,"2022-2023",2022,"T-008-T","Chelsea Women","T-013-T","Everton Women",2074,5,"Sunday",1,2.4,1.6,9078.2
+"M-2022-2023-1-114-M",2023-05-07,"2022-2023",2022,"T-017-T","Liverpool Women","T-020-T","Manchester City Women",2552,5,"Sunday",1,1,2.4,1672
+"M-2022-2023-1-115-M",2023-05-07,"2022-2023",2022,"T-021-T","Manchester United Women","T-028-T","Tottenham Hotspur Women",5790,5,"Sunday",1,2.4,1,10175.8
+"M-2022-2023-1-116-M",2023-05-07,"2022-2023",2022,"T-023-T","Reading Women","T-002-T","Aston Villa Women",1250,5,"Sunday",1,0.2,1.4,1898
+"M-2022-2023-1-117-M",2023-05-10,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-001-T","Arsenal Women",4411,5,"Wednesday",0,1.4,2.4,3175.2
+"M-2022-2023-1-118-M",2023-05-10,"2022-2023",2022,"T-008-T","Chelsea Women","T-014-T","Leicester City Women",1308,5,"Wednesday",0,2.4,1.2,1823
+"M-2022-2023-1-119-M",2023-05-17,"2022-2023",2022,"T-013-T","Everton Women","T-001-T","Arsenal Women",1350,5,"Wednesday",0,1.4,2.4,5141.6
+"M-2022-2023-1-120-M",2023-05-17,"2022-2023",2022,"T-030-T","West Ham United Women","T-008-T","Chelsea Women",1373,5,"Wednesday",0,0.2,2.4,1694.8
+"M-2022-2023-1-121-M",2023-05-20,"2022-2023",2022,"T-028-T","Tottenham Hotspur Women","T-023-T","Reading Women",6403,5,"Saturday",1,0.4,0.2,6270.4
+"M-2022-2023-1-122-M",2023-05-21,"2022-2023",2022,"T-002-T","Aston Villa Women","T-017-T","Liverpool Women",7517,5,"Sunday",1,1.4,1.4,3582.8
+"M-2022-2023-1-123-M",2023-05-21,"2022-2023",2022,"T-008-T","Chelsea Women","T-001-T","Arsenal Women",3456,5,"Sunday",1,3,2.4,1847.8
+"M-2022-2023-1-124-M",2023-05-21,"2022-2023",2022,"T-013-T","Everton Women","T-005-T","Brighton and Hove Albion Women",670,5,"Sunday",1,1.2,1.4,5288.4
+"M-2022-2023-1-125-M",2023-05-21,"2022-2023",2022,"T-014-T","Leicester City Women","T-030-T","West Ham United Women",4023,5,"Sunday",1,1.2,0.2,2614
+"M-2022-2023-1-126-M",2023-05-21,"2022-2023",2022,"T-021-T","Manchester United Women","T-020-T","Manchester City Women",7864,5,"Sunday",1,3,1.8,9801.4
+"M-2022-2023-1-127-M",2023-05-27,"2022-2023",2022,"T-001-T","Arsenal Women","T-002-T","Aston Villa Women",4018,5,"Saturday",1,1.8,1,12472.2
+"M-2022-2023-1-128-M",2023-05-27,"2022-2023",2022,"T-005-T","Brighton and Hove Albion Women","T-014-T","Leicester City Women",3073,5,"Saturday",1,0.8,1.2,3538.8
+"M-2022-2023-1-129-M",2023-05-27,"2022-2023",2022,"T-017-T","Liverpool Women","T-021-T","Manchester United Women",5778,5,"Saturday",1,1.4,3,1967.4
+"M-2022-2023-1-130-M",2023-05-27,"2022-2023",2022,"T-020-T","Manchester City Women","T-013-T","Everton Women",3828,5,"Saturday",1,1.2,1.2,3839.8
+"M-2022-2023-1-131-M",2023-05-27,"2022-2023",2022,"T-023-T","Reading Women","T-008-T","Chelsea Women",6305,5,"Saturday",1,0,3,1937.6
+"M-2022-2023-1-132-M",2023-05-27,"2022-2023",2022,"T-030-T","West Ham United Women","T-028-T","Tottenham Hotspur Women",2084,5,"Saturday",1,0.8,1,1761.8
+"M-2023-2024-1-001-M",2023-10-01,"2023-2024",2023,"T-001-T","Arsenal Women","T-017-T","Liverpool Women",54115,10,"Sunday",1,1.8,0.8,3899.6
+"M-2023-2024-1-002-M",2023-10-01,"2023-2024",2023,"T-002-T","Aston Villa Women","T-021-T","Manchester United Women",12533,10,"Sunday",1,1.6,3,4676.4
+"M-2023-2024-1-003-M",2023-10-01,"2023-2024",2023,"T-006-T","Bristol City Women","T-014-T","Leicester City Women",4132,10,"Sunday",1,0.4,1.2,849.6
+"M-2023-2024-1-004-M",2023-10-01,"2023-2024",2023,"T-008-T","Chelsea Women","T-028-T","Tottenham Hotspur Women",14776,10,"Sunday",1,3,1.2,2355.8
+"M-2023-2024-1-005-M",2023-10-01,"2023-2024",2023,"T-013-T","Everton Women","T-005-T","Brighton and Hove Albion Women",1295,10,"Sunday",1,1.2,0.8,5305.6
+"M-2023-2024-1-006-M",2023-10-01,"2023-2024",2023,"T-030-T","West Ham United Women","T-020-T","Manchester City Women",1360,10,"Sunday",1,0.8,1.8,1861.4
+"M-2023-2024-1-007-M",2023-10-06,"2023-2024",2023,"T-021-T","Manchester United Women","T-001-T","Arsenal Women",8312,10,"Friday",0,3,1.2,10366.2
+"M-2023-2024-1-008-M",2023-10-08,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-030-T","West Ham United Women",1126,10,"Sunday",1,1.2,0.8,3453.4
+"M-2023-2024-1-009-M",2023-10-08,"2023-2024",2023,"T-014-T","Leicester City Women","T-013-T","Everton Women",2150,10,"Sunday",1,1.2,0.6,2952.8
+"M-2023-2024-1-010-M",2023-10-08,"2023-2024",2023,"T-017-T","Liverpool Women","T-002-T","Aston Villa Women",2963,10,"Sunday",1,1.4,1.4,2801.4
+"M-2023-2024-1-011-M",2023-10-08,"2023-2024",2023,"T-020-T","Manchester City Women","T-008-T","Chelsea Women",5249,10,"Sunday",1,1.8,3,3697
+"M-2023-2024-1-012-M",2023-10-08,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-006-T","Bristol City Women",1605,10,"Sunday",1,1,0.2,3163
+"M-2023-2024-1-013-M",2023-10-14,"2023-2024",2023,"T-008-T","Chelsea Women","T-030-T","West Ham United Women",3313,10,"Saturday",1,2.6,1.4,4655.6
+"M-2023-2024-1-014-M",2023-10-15,"2023-2024",2023,"T-001-T","Arsenal Women","T-002-T","Aston Villa Women",35829,10,"Sunday",1,0.8,1.4,14011.8
+"M-2023-2024-1-015-M",2023-10-15,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-028-T","Tottenham Hotspur Women",6951,10,"Sunday",1,0.6,1.4,2803.6
+"M-2023-2024-1-016-M",2023-10-15,"2023-2024",2023,"T-017-T","Liverpool Women","T-013-T","Everton Women",23088,10,"Sunday",1,2,0.6,3030.4
+"M-2023-2024-1-017-M",2023-10-15,"2023-2024",2023,"T-020-T","Manchester City Women","T-006-T","Bristol City Women",3789,10,"Sunday",1,1.4,0.2,4010
+"M-2023-2024-1-018-M",2023-10-15,"2023-2024",2023,"T-021-T","Manchester United Women","T-014-T","Leicester City Women",4903,10,"Sunday",1,2.6,1.8,11308.6
+"M-2023-2024-1-019-M",2023-10-21,"2023-2024",2023,"T-002-T","Aston Villa Women","T-028-T","Tottenham Hotspur Women",2810,10,"Saturday",1,0.8,2,6910
+"M-2023-2024-1-020-M",2023-10-21,"2023-2024",2023,"T-014-T","Leicester City Women","T-020-T","Manchester City Women",2447,10,"Saturday",1,2,2,2819.8
+"M-2023-2024-1-021-M",2023-10-22,"2023-2024",2023,"T-006-T","Bristol City Women","T-001-T","Arsenal Women",12008,10,"Sunday",1,0,0.8,1478.8
+"M-2023-2024-1-022-M",2023-10-22,"2023-2024",2023,"T-008-T","Chelsea Women","T-005-T","Brighton and Hove Albion Women",3647,10,"Sunday",1,2.6,0.6,4985.4
+"M-2023-2024-1-023-M",2023-10-22,"2023-2024",2023,"T-013-T","Everton Women","T-021-T","Manchester United Women",1990,10,"Sunday",1,1.2,2.2,5403.6
+"M-2023-2024-1-024-M",2023-10-22,"2023-2024",2023,"T-030-T","West Ham United Women","T-017-T","Liverpool Women",1163,10,"Sunday",1,1.4,1.4,1607
+"M-2023-2024-1-025-M",2023-11-04,"2023-2024",2023,"T-002-T","Aston Villa Women","T-008-T","Chelsea Women",4086,11,"Saturday",1,0.6,2.6,6174.2
+"M-2023-2024-1-026-M",2023-11-05,"2023-2024",2023,"T-001-T","Arsenal Women","T-020-T","Manchester City Women",3453,11,"Sunday",1,1.4,2.6,20384.8
+"M-2023-2024-1-027-M",2023-11-05,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-021-T","Manchester United Women",3444,11,"Sunday",1,0.6,2.2,3702.6
+"M-2023-2024-1-028-M",2023-11-05,"2023-2024",2023,"T-017-T","Liverpool Women","T-014-T","Leicester City Women",1783,11,"Sunday",1,1.4,2,7253.8
+"M-2023-2024-1-029-M",2023-11-05,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-013-T","Everton Women",1920,11,"Sunday",1,2,0.6,3423
+"M-2023-2024-1-030-M",2023-11-05,"2023-2024",2023,"T-030-T","West Ham United Women","T-006-T","Bristol City Women",791,11,"Sunday",1,1,0,1598.8
+"M-2023-2024-1-031-M",2023-11-12,"2023-2024",2023,"T-006-T","Bristol City Women","T-002-T","Aston Villa Women",4407,11,"Sunday",1,0.6,0,3752.6
+"M-2023-2024-1-032-M",2023-11-12,"2023-2024",2023,"T-013-T","Everton Women","T-008-T","Chelsea Women",1737,11,"Sunday",1,0.8,2.6,1369.4
+"M-2023-2024-1-033-M",2023-11-12,"2023-2024",2023,"T-014-T","Leicester City Women","T-001-T","Arsenal Women",4179,11,"Sunday",1,1.4,2,3061.8
+"M-2023-2024-1-034-M",2023-11-12,"2023-2024",2023,"T-020-T","Manchester City Women","T-005-T","Brighton and Hove Albion Women",2885,11,"Sunday",1,2,0.8,3723.4
+"M-2023-2024-1-035-M",2023-11-12,"2023-2024",2023,"T-021-T","Manchester United Women","T-030-T","West Ham United Women",4396,11,"Sunday",1,1.8,0.8,6705.4
+"M-2023-2024-1-036-M",2023-11-12,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-017-T","Liverpool Women",2155,11,"Sunday",1,2,2,3056.2
+"M-2023-2024-1-037-M",2023-11-18,"2023-2024",2023,"T-008-T","Chelsea Women","T-017-T","Liverpool Women",12802,11,"Saturday",1,2.6,1.6,5300
+"M-2023-2024-1-038-M",2023-11-19,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-001-T","Arsenal Women",4921,11,"Sunday",1,0.8,2.6,3801
+"M-2023-2024-1-039-M",2023-11-19,"2023-2024",2023,"T-013-T","Everton Women","T-006-T","Bristol City Women",886,11,"Sunday",1,0.8,0.6,1408.4
+"M-2023-2024-1-040-M",2023-11-19,"2023-2024",2023,"T-014-T","Leicester City Women","T-028-T","Tottenham Hotspur Women",1953,11,"Sunday",1,0.8,2.2,3392.2
+"M-2023-2024-1-041-M",2023-11-19,"2023-2024",2023,"T-021-T","Manchester United Women","T-020-T","Manchester City Women",43615,11,"Sunday",1,1.8,1.4,6253
+"M-2023-2024-1-042-M",2023-11-19,"2023-2024",2023,"T-030-T","West Ham United Women","T-002-T","Aston Villa Women",1406,11,"Sunday",1,0.8,0.6,1354.2
+"M-2023-2024-1-043-M",2023-11-26,"2023-2024",2023,"T-001-T","Arsenal Women","T-030-T","West Ham United Women",3686,11,"Sunday",1,3,0.2,20279.4
+"M-2023-2024-1-044-M",2023-11-26,"2023-2024",2023,"T-002-T","Aston Villa Women","T-013-T","Everton Women",4203,11,"Sunday",1,1.2,1,6224.4
+"M-2023-2024-1-045-M",2023-11-26,"2023-2024",2023,"T-006-T","Bristol City Women","T-021-T","Manchester United Women",14138,11,"Sunday",1,0.8,1.6,4391.6
+"M-2023-2024-1-046-M",2023-11-26,"2023-2024",2023,"T-008-T","Chelsea Women","T-014-T","Leicester City Women",2558,11,"Sunday",1,3,0.4,7598.8
+"M-2023-2024-1-047-M",2023-11-26,"2023-2024",2023,"T-017-T","Liverpool Women","T-005-T","Brighton and Hove Albion Women",1344,11,"Sunday",1,1,0.8,7232.8
+"M-2023-2024-1-048-M",2023-11-26,"2023-2024",2023,"T-020-T","Manchester City Women","T-028-T","Tottenham Hotspur Women",2134,11,"Sunday",1,1.8,1.8,3770.6
+"M-2023-2024-1-049-M",2023-12-09,"2023-2024",2023,"T-020-T","Manchester City Women","T-002-T","Aston Villa Women",3047,12,"Saturday",1,1.8,1.2,3577
+"M-2023-2024-1-050-M",2023-12-10,"2023-2024",2023,"T-001-T","Arsenal Women","T-008-T","Chelsea Women",59042,12,"Sunday",1,3,3,20220.2
+"M-2023-2024-1-051-M",2023-12-10,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-014-T","Leicester City Women",1954,12,"Sunday",1,0.8,0.2,3903
+"M-2023-2024-1-052-M",2023-12-10,"2023-2024",2023,"T-017-T","Liverpool Women","T-006-T","Bristol City Women",1341,12,"Sunday",1,1.6,0.8,6991.2
+"M-2023-2024-1-053-M",2023-12-10,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-021-T","Manchester United Women",2152,12,"Sunday",1,1.2,2,3255.4
+"M-2023-2024-1-054-M",2023-12-10,"2023-2024",2023,"T-030-T","West Ham United Women","T-013-T","Everton Women",614,12,"Sunday",1,0.2,1,1360.8
+"M-2023-2024-1-055-M",2023-12-16,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-001-T","Arsenal Women",19480,12,"Saturday",1,0.6,3,2847
+"M-2023-2024-1-056-M",2023-12-17,"2023-2024",2023,"T-002-T","Aston Villa Women","T-005-T","Brighton and Hove Albion Women",1784,12,"Sunday",1,1.2,1,6229.8
+"M-2023-2024-1-057-M",2023-12-17,"2023-2024",2023,"T-006-T","Bristol City Women","T-008-T","Chelsea Women",9442,12,"Sunday",1,1,2.4,7138.4
+"M-2023-2024-1-058-M",2023-12-17,"2023-2024",2023,"T-013-T","Everton Women","T-020-T","Manchester City Women",1167,12,"Sunday",1,1.6,1.8,1315.6
+"M-2023-2024-1-059-M",2023-12-17,"2023-2024",2023,"T-014-T","Leicester City Women","T-030-T","West Ham United Women",1521,12,"Sunday",1,0.4,0,2950.4
+"M-2023-2024-1-060-M",2023-12-17,"2023-2024",2023,"T-021-T","Manchester United Women","T-017-T","Liverpool Women",6303,12,"Sunday",1,2,1.6,13818
+"M-2023-2024-1-061-M",2024-01-19,"2023-2024",2023,"T-014-T","Leicester City Women","T-002-T","Aston Villa Women",1064,1,"Friday",0,0.6,1.8,2450
+"M-2023-2024-1-062-M",2024-01-20,"2023-2024",2023,"T-001-T","Arsenal Women","T-013-T","Everton Women",3713,1,"Saturday",1,2.4,1.4,31225
+"M-2023-2024-1-063-M",2024-01-21,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-006-T","Bristol City Women",2049,1,"Sunday",1,0.8,0.4,3679.2
+"M-2023-2024-1-064-M",2024-01-21,"2023-2024",2023,"T-008-T","Chelsea Women","T-021-T","Manchester United Women",20473,1,"Sunday",1,2.4,1.8,7419.2
+"M-2023-2024-1-065-M",2024-01-21,"2023-2024",2023,"T-020-T","Manchester City Women","T-017-T","Liverpool Women",4599,1,"Sunday",1,2.4,1.6,3420.8
+"M-2023-2024-1-066-M",2024-01-21,"2023-2024",2023,"T-030-T","West Ham United Women","T-028-T","Tottenham Hotspur Women",1293,1,"Sunday",1,0.2,1,1066.8
+"M-2023-2024-1-067-M",2024-01-27,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-008-T","Chelsea Women",4549,1,"Saturday",1,0.8,2.4,3863.8
+"M-2023-2024-1-068-M",2024-01-28,"2023-2024",2023,"T-006-T","Bristol City Women","T-030-T","West Ham United Women",6214,1,"Sunday",1,0.4,0.2,8825.4
+"M-2023-2024-1-069-M",2024-01-28,"2023-2024",2023,"T-013-T","Everton Women","T-014-T","Leicester City Women",891,1,"Sunday",1,1.4,0.6,1415
+"M-2023-2024-1-070-M",2024-01-28,"2023-2024",2023,"T-017-T","Liverpool Women","T-001-T","Arsenal Women",6085,1,"Sunday",1,1.4,2.4,6103.8
+"M-2023-2024-1-071-M",2024-01-28,"2023-2024",2023,"T-021-T","Manchester United Women","T-002-T","Aston Villa Women",6347,1,"Sunday",1,1.2,1.8,13505.8
+"M-2023-2024-1-072-M",2024-01-28,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-020-T","Manchester City Women",2889,1,"Sunday",1,1.4,3,5462.4
+"M-2023-2024-1-073-M",2024-02-03,"2023-2024",2023,"T-002-T","Aston Villa Women","T-006-T","Bristol City Women",2190,2,"Saturday",1,1.2,0.2,5083.2
+"M-2023-2024-1-074-M",2024-02-04,"2023-2024",2023,"T-008-T","Chelsea Women","T-013-T","Everton Women",2013,2,"Sunday",1,2.4,1.2,8558.6
+"M-2023-2024-1-075-M",2024-02-04,"2023-2024",2023,"T-017-T","Liverpool Women","T-028-T","Tottenham Hotspur Women",1979,2,"Sunday",1,1.4,1.2,6728.2
+"M-2023-2024-1-076-M",2024-02-04,"2023-2024",2023,"T-020-T","Manchester City Women","T-014-T","Leicester City Women",3383,2,"Sunday",1,3,1,3290.8
+"M-2023-2024-1-077-M",2024-02-04,"2023-2024",2023,"T-021-T","Manchester United Women","T-005-T","Brighton and Hove Albion Women",4060,2,"Sunday",1,1.8,0.8,13112.8
+"M-2023-2024-1-078-M",2024-02-04,"2023-2024",2023,"T-030-T","West Ham United Women","T-001-T","Arsenal Women",4172,2,"Sunday",1,0.8,2.4,1053.4
+"M-2023-2024-1-079-M",2024-02-16,"2023-2024",2023,"T-008-T","Chelsea Women","T-020-T","Manchester City Women",3284,2,"Friday",0,2.4,3,8298.6
+"M-2023-2024-1-080-M",2024-02-17,"2023-2024",2023,"T-001-T","Arsenal Women","T-021-T","Manchester United Women",60160,2,"Saturday",1,1.8,1.8,21144.6
+"M-2023-2024-1-081-M",2024-02-18,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-017-T","Liverpool Women",2959,2,"Sunday",1,0.8,1,3383.4
+"M-2023-2024-1-082-M",2024-02-18,"2023-2024",2023,"T-013-T","Everton Women","T-030-T","West Ham United Women",997,2,"Sunday",1,0.6,1.4,1334.2
+"M-2023-2024-1-083-M",2024-02-18,"2023-2024",2023,"T-014-T","Leicester City Women","T-006-T","Bristol City Women",2219,2,"Sunday",1,1,0.4,2232.8
+"M-2023-2024-1-084-M",2024-02-18,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-002-T","Aston Villa Women",1971,2,"Sunday",1,1.4,1.4,5719.2
+"M-2023-2024-1-085-M",2024-03-02,"2023-2024",2023,"T-020-T","Manchester City Women","T-013-T","Everton Women",3223,3,"Saturday",1,3,0.6,3209.6
+"M-2023-2024-1-086-M",2024-03-03,"2023-2024",2023,"T-001-T","Arsenal Women","T-028-T","Tottenham Hotspur Women",60050,3,"Sunday",1,1.8,1.4,26010.8
+"M-2023-2024-1-087-M",2024-03-03,"2023-2024",2023,"T-002-T","Aston Villa Women","T-017-T","Liverpool Women",3045,3,"Sunday",1,2,1.4,3014.6
+"M-2023-2024-1-088-M",2024-03-03,"2023-2024",2023,"T-006-T","Bristol City Women","T-005-T","Brighton and Hove Albion Women",3468,3,"Sunday",1,0.2,0.6,9241.8
+"M-2023-2024-1-089-M",2024-03-03,"2023-2024",2023,"T-014-T","Leicester City Women","T-008-T","Chelsea Women",3101,3,"Sunday",1,1.4,2.4,2187.2
+"M-2023-2024-1-090-M",2024-03-03,"2023-2024",2023,"T-030-T","West Ham United Women","T-021-T","Manchester United Women",3171,3,"Sunday",1,1.4,1.2,1655.2
+"M-2023-2024-1-091-M",2024-03-15,"2023-2024",2023,"T-008-T","Chelsea Women","T-001-T","Arsenal Women",32970,3,"Friday",0,2.4,2.4,8226
+"M-2023-2024-1-092-M",2024-03-16,"2023-2024",2023,"T-013-T","Everton Women","T-002-T","Aston Villa Women",1097,3,"Saturday",1,0.6,1.4,1135.6
+"M-2023-2024-1-093-M",2024-03-17,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-020-T","Manchester City Women",3490,3,"Sunday",1,1.2,3,3286.4
+"M-2023-2024-1-094-M",2024-03-17,"2023-2024",2023,"T-017-T","Liverpool Women","T-030-T","West Ham United Women",1397,3,"Sunday",1,1.4,1.4,2506.4
+"M-2023-2024-1-095-M",2024-03-17,"2023-2024",2023,"T-021-T","Manchester United Women","T-006-T","Bristol City Women",4254,3,"Sunday",1,1.4,0.2,12944.2
+"M-2023-2024-1-096-M",2024-03-17,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-014-T","Leicester City Women",1507,3,"Sunday",1,0.8,1.2,5729.4
+"M-2023-2024-1-097-M",2024-03-23,"2023-2024",2023,"T-020-T","Manchester City Women","T-021-T","Manchester United Women",40086,3,"Saturday",1,3,2,3277.2
+"M-2023-2024-1-098-M",2024-03-24,"2023-2024",2023,"T-002-T","Aston Villa Women","T-001-T","Arsenal Women",10076,3,"Sunday",1,1.4,1.8,3061.6
+"M-2023-2024-1-099-M",2024-03-24,"2023-2024",2023,"T-006-T","Bristol City Women","T-028-T","Tottenham Hotspur Women",5262,3,"Sunday",1,0.2,0.8,7533.8
+"M-2023-2024-1-100-M",2024-03-24,"2023-2024",2023,"T-013-T","Everton Women","T-017-T","Liverpool Women",9457,3,"Sunday",1,0.6,2,1007.6
+"M-2023-2024-1-101-M",2024-03-24,"2023-2024",2023,"T-014-T","Leicester City Women","T-005-T","Brighton and Hove Albion Women",2714,3,"Sunday",1,1.2,0.6,1971.6
+"M-2023-2024-1-102-M",2024-03-24,"2023-2024",2023,"T-030-T","West Ham United Women","T-008-T","Chelsea Women",2555,3,"Sunday",1,1.4,2.4,2131.2
+"M-2023-2024-1-103-M",2024-03-30,"2023-2024",2023,"T-002-T","Aston Villa Women","T-014-T","Leicester City Women",2182,3,"Saturday",1,1.4,0.6,4259.6
+"M-2023-2024-1-104-M",2024-03-30,"2023-2024",2023,"T-017-T","Liverpool Women","T-020-T","Manchester City Women",3377,3,"Saturday",1,2.2,3,2429.2
+"M-2023-2024-1-105-M",2024-03-31,"2023-2024",2023,"T-021-T","Manchester United Women","T-013-T","Everton Women",4902,3,"Sunday",1,1.4,0.8,12915.8
+"M-2023-2024-1-106-M",2024-03-31,"2023-2024",2023,"T-030-T","West Ham United Women","T-005-T","Brighton and Hove Albion Women",1769,3,"Sunday",1,0.8,1.2,2361
+"M-2023-2024-1-107-M",2024-04-14,"2023-2024",2023,"T-001-T","Arsenal Women","T-006-T","Bristol City Women",3565,4,"Sunday",1,1.8,0.2,37330.2
+"M-2023-2024-1-108-M",2024-04-17,"2023-2024",2023,"T-008-T","Chelsea Women","T-002-T","Aston Villa Women",1801,4,"Wednesday",0,2.4,1.4,12259.6
+"M-2023-2024-1-109-M",2024-04-19,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-013-T","Everton Women",4987,4,"Friday",0,1.4,0.8,3000.2
+"M-2023-2024-1-110-M",2024-04-20,"2023-2024",2023,"T-006-T","Bristol City Women","T-017-T","Liverpool Women",4780,4,"Saturday",1,0,2,7704.8
+"M-2023-2024-1-111-M",2024-04-21,"2023-2024",2023,"T-001-T","Arsenal Women","T-014-T","Leicester City Women",42820,4,"Sunday",1,2.4,0.8,37306
+"M-2023-2024-1-112-M",2024-04-21,"2023-2024",2023,"T-020-T","Manchester City Women","T-030-T","West Ham United Women",4385,4,"Sunday",1,3,0.4,10867.6
+"M-2023-2024-1-113-M",2024-04-21,"2023-2024",2023,"T-021-T","Manchester United Women","T-028-T","Tottenham Hotspur Women",4697,4,"Sunday",1,1.4,1.4,5173.2
+"M-2023-2024-1-114-M",2024-04-28,"2023-2024",2023,"T-002-T","Aston Villa Women","T-030-T","West Ham United Women",4282,4,"Sunday",1,0.8,0.4,3855.4
+"M-2023-2024-1-115-M",2024-04-28,"2023-2024",2023,"T-006-T","Bristol City Women","T-020-T","Manchester City Women",8749,4,"Sunday",1,0,3,5833.2
+"M-2023-2024-1-116-M",2024-04-28,"2023-2024",2023,"T-013-T","Everton Women","T-001-T","Arsenal Women",1997,4,"Sunday",1,0.8,2.4,2721.8
+"M-2023-2024-1-117-M",2024-04-28,"2023-2024",2023,"T-014-T","Leicester City Women","T-021-T","Manchester United Women",5211,4,"Sunday",1,0.2,1.6,2123.8
+"M-2023-2024-1-118-M",2024-04-28,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-005-T","Brighton and Hove Albion Women",1290,4,"Sunday",1,1.4,1.4,5599.8
+"M-2023-2024-1-119-M",2024-05-01,"2023-2024",2023,"T-017-T","Liverpool Women","T-008-T","Chelsea Women",2129,5,"Wednesday",0,2,2.4,2835.8
+"M-2023-2024-1-120-M",2024-05-04,"2023-2024",2023,"T-005-T","Brighton and Hove Albion Women","T-002-T","Aston Villa Women",2651,5,"Saturday",1,1,1,3606.8
+"M-2023-2024-1-121-M",2024-05-04,"2023-2024",2023,"T-013-T","Everton Women","T-028-T","Tottenham Hotspur Women",1262,5,"Saturday",1,1,1.6,2887.8
+"M-2023-2024-1-122-M",2024-05-05,"2023-2024",2023,"T-008-T","Chelsea Women","T-006-T","Bristol City Women",4289,5,"Sunday",1,2.4,0,12108.2
+"M-2023-2024-1-123-M",2024-05-05,"2023-2024",2023,"T-017-T","Liverpool Women","T-021-T","Manchester United Women",4567,5,"Sunday",1,2,2,2993.4
+"M-2023-2024-1-124-M",2024-05-05,"2023-2024",2023,"T-020-T","Manchester City Women","T-001-T","Arsenal Women",5409,5,"Sunday",1,3,2,11135.2
+"M-2023-2024-1-125-M",2024-05-05,"2023-2024",2023,"T-030-T","West Ham United Women","T-014-T","Leicester City Women",1846,5,"Sunday",1,0.4,0.2,2592
+"M-2023-2024-1-126-M",2024-05-15,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-008-T","Chelsea Women",2523,5,"Wednesday",0,1.8,2.4,5427.4
+"M-2023-2024-1-127-M",2024-05-18,"2023-2024",2023,"T-001-T","Arsenal Women","T-005-T","Brighton and Hove Albion Women",3553,5,"Saturday",1,2.6,1,34061.6
+"M-2023-2024-1-128-M",2024-05-18,"2023-2024",2023,"T-002-T","Aston Villa Women","T-020-T","Manchester City Women",8912,5,"Saturday",1,1,2.4,4355
+"M-2023-2024-1-129-M",2024-05-18,"2023-2024",2023,"T-006-T","Bristol City Women","T-013-T","Everton Women",4112,5,"Saturday",1,0,1.2,5694.6
+"M-2023-2024-1-130-M",2024-05-18,"2023-2024",2023,"T-014-T","Leicester City Women","T-017-T","Liverpool Women",2764,5,"Saturday",1,0.4,2,2861.8
+"M-2023-2024-1-131-M",2024-05-18,"2023-2024",2023,"T-021-T","Manchester United Women","T-008-T","Chelsea Women",28737,5,"Saturday",1,1.4,2.4,4852
+"M-2023-2024-1-132-M",2024-05-18,"2023-2024",2023,"T-028-T","Tottenham Hotspur Women","T-030-T","West Ham United Women",9999,5,"Saturday",1,1.2,0.6,2036
+"M-2024-2025-1-001-M",2024-09-20,"2024-2025",2024,"T-008-T","Chelsea Women","T-002-T","Aston Villa Women",4337,9,"Friday",0,2.4,1,8871.4
+"M-2024-2025-1-002-M",2024-09-21,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-013-T","Everton Women",2125,9,"Saturday",1,0.4,1.6,3727.2
+"M-2024-2025-1-003-M",2024-09-21,"2024-2025",2024,"T-021-T","Manchester United Women","T-030-T","West Ham United Women",8761,9,"Saturday",1,1.4,0.6,9330
+"M-2024-2025-1-004-M",2024-09-22,"2024-2025",2024,"T-001-T","Arsenal Women","T-020-T","Manchester City Women",41818,9,"Sunday",1,2.6,2.4,34029.6
+"M-2024-2025-1-005-M",2024-09-22,"2024-2025",2024,"T-017-T","Liverpool Women","T-014-T","Leicester City Women",3058,9,"Sunday",1,2.4,0.4,2689.8
+"M-2024-2025-1-006-M",2024-09-22,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-010-T","Crystal Palace Women",1778,9,"Sunday",1,1.2,,3458
+"M-2024-2025-1-007-M",2024-09-27,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-008-T","Chelsea Women",5003,9,"Friday",0,0,2.4,
+"M-2024-2025-1-008-M",2024-09-29,"2024-2025",2024,"T-002-T","Aston Villa Women","T-028-T","Tottenham Hotspur Women",2912,9,"Sunday",1,0.8,1.6,5699.4
+"M-2024-2025-1-009-M",2024-09-29,"2024-2025",2024,"T-013-T","Everton Women","T-021-T","Manchester United Women",1343,9,"Sunday",1,1.6,1.4,2962
+"M-2024-2025-1-010-M",2024-09-29,"2024-2025",2024,"T-014-T","Leicester City Women","T-001-T","Arsenal Women",5163,9,"Sunday",1,0.4,2.2,3201.8
+"M-2024-2025-1-011-M",2024-09-29,"2024-2025",2024,"T-020-T","Manchester City Women","T-005-T","Brighton and Hove Albion Women",3727,9,"Sunday",1,2,0.8,11297.2
+"M-2024-2025-1-012-M",2024-09-29,"2024-2025",2024,"T-030-T","West Ham United Women","T-017-T","Liverpool Women",1799,9,"Sunday",1,0.4,2.6,2702.6
+"M-2024-2025-1-013-M",2024-10-05,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-002-T","Aston Villa Women",2152,10,"Saturday",1,0.8,1,3242.4
+"M-2024-2025-1-014-M",2024-10-06,"2024-2025",2024,"T-001-T","Arsenal Women","T-013-T","Everton Women",25480,10,"Sunday",1,2.2,1,30361.2
+"M-2024-2025-1-015-M",2024-10-06,"2024-2025",2024,"T-014-T","Leicester City Women","T-010-T","Crystal Palace Women",1806,10,"Sunday",1,0.4,0,3790.6
+"M-2024-2025-1-016-M",2024-10-06,"2024-2025",2024,"T-020-T","Manchester City Women","T-030-T","West Ham United Women",3316,10,"Sunday",1,2,0.6,11366
+"M-2024-2025-1-017-M",2024-10-06,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-017-T","Liverpool Women",2206,10,"Sunday",1,1.6,2.2,3419.4
+"M-2024-2025-1-018-M",2024-10-12,"2024-2025",2024,"T-001-T","Arsenal Women","T-008-T","Chelsea Women",45860,10,"Saturday",1,2.2,3,23447.2
+"M-2024-2025-1-019-M",2024-10-13,"2024-2025",2024,"T-002-T","Aston Villa Women","T-014-T","Leicester City Women",2907,10,"Sunday",1,0.8,0.4,5672.8
+"M-2024-2025-1-020-M",2024-10-13,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-005-T","Brighton and Hove Albion Women",1166,10,"Sunday",1,1,1.2,5003
+"M-2024-2025-1-021-M",2024-10-13,"2024-2025",2024,"T-013-T","Everton Women","T-030-T","West Ham United Women",1087,10,"Sunday",1,1,0.4,3031.2
+"M-2024-2025-1-022-M",2024-10-13,"2024-2025",2024,"T-017-T","Liverpool Women","T-020-T","Manchester City Women",17484,10,"Sunday",1,2.2,2,2905.6
+"M-2024-2025-1-023-M",2024-10-13,"2024-2025",2024,"T-021-T","Manchester United Women","T-028-T","Tottenham Hotspur Women",4473,10,"Sunday",1,1.8,1.4,10270.2
+"M-2024-2025-1-024-M",2024-10-19,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-021-T","Manchester United Women",8369,10,"Saturday",1,1.8,1.8,3081
+"M-2024-2025-1-025-M",2024-10-20,"2024-2025",2024,"T-008-T","Chelsea Women","T-028-T","Tottenham Hotspur Women",4152,10,"Sunday",1,3,1.4,9336.2
+"M-2024-2025-1-026-M",2024-10-20,"2024-2025",2024,"T-014-T","Leicester City Women","T-013-T","Everton Women",1398,10,"Sunday",1,0.4,1,3531.6
+"M-2024-2025-1-027-M",2024-10-20,"2024-2025",2024,"T-017-T","Liverpool Women","T-010-T","Crystal Palace Women",3007,10,"Sunday",1,1.6,0.75,6123
+"M-2024-2025-1-028-M",2024-10-20,"2024-2025",2024,"T-020-T","Manchester City Women","T-002-T","Aston Villa Women",3528,10,"Sunday",1,2.6,0.4,11384.6
+"M-2024-2025-1-029-M",2024-10-20,"2024-2025",2024,"T-030-T","West Ham United Women","T-001-T","Arsenal Women",3300,10,"Sunday",1,0.4,1.6,2228
+"M-2024-2025-1-030-M",2024-11-03,"2024-2025",2024,"T-002-T","Aston Villa Women","T-017-T","Liverpool Women",3213,11,"Sunday",1,0.4,1.2,4239
+"M-2024-2025-1-031-M",2024-11-03,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-014-T","Leicester City Women",2082,11,"Sunday",1,2,1,4056.8
+"M-2024-2025-1-032-M",2024-11-03,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-020-T","Manchester City Women",2275,11,"Sunday",1,0.8,2.6,3084.5
+"M-2024-2025-1-033-M",2024-11-03,"2024-2025",2024,"T-013-T","Everton Women","T-008-T","Chelsea Women",2109,11,"Sunday",1,0.4,3,3029.2
+"M-2024-2025-1-034-M",2024-11-03,"2024-2025",2024,"T-021-T","Manchester United Women","T-001-T","Arsenal Women",8348,11,"Sunday",1,2,1.6,10314
+"M-2024-2025-1-035-M",2024-11-03,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-030-T","West Ham United Women",2216,11,"Sunday",1,0.8,0.4,3559.2
+"M-2024-2025-1-036-M",2024-11-08,"2024-2025",2024,"T-001-T","Arsenal Women","T-005-T","Brighton and Hove Albion Women",22467,11,"Friday",0,1.6,2,31906.2
+"M-2024-2025-1-037-M",2024-11-08,"2024-2025",2024,"T-020-T","Manchester City Women","T-028-T","Tottenham Hotspur Women",10319,11,"Friday",0,3,0.8,4073
+"M-2024-2025-1-038-M",2024-11-10,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-013-T","Everton Women",502,11,"Sunday",1,0.8,0.4,2814.66666666667
+"M-2024-2025-1-039-M",2024-11-10,"2024-2025",2024,"T-017-T","Liverpool Women","T-008-T","Chelsea Women",4514,11,"Sunday",1,1.6,3,6049
+"M-2024-2025-1-040-M",2024-11-10,"2024-2025",2024,"T-021-T","Manchester United Women","T-002-T","Aston Villa Women",3833,11,"Sunday",1,2.2,0.4,11003.2
+"M-2024-2025-1-041-M",2024-11-10,"2024-2025",2024,"T-030-T","West Ham United Women","T-014-T","Leicester City Women",1617,11,"Sunday",1,0.4,0.8,2253.8
+"M-2024-2025-1-042-M",2024-11-16,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-030-T","West Ham United Women",4638,11,"Saturday",1,2,0.8,3475.8
+"M-2024-2025-1-043-M",2024-11-16,"2024-2025",2024,"T-008-T","Chelsea Women","T-020-T","Manchester City Women",19499,11,"Saturday",1,3,3,9509.8
+"M-2024-2025-1-044-M",2024-11-16,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-001-T","Arsenal Women",28852,11,"Saturday",1,0.6,1.6,3744.4
+"M-2024-2025-1-045-M",2024-11-17,"2024-2025",2024,"T-002-T","Aston Villa Women","T-010-T","Crystal Palace Women",2673,11,"Sunday",1,0.4,1,4445.2
+"M-2024-2025-1-046-M",2024-11-17,"2024-2025",2024,"T-013-T","Everton Women","T-017-T","Liverpool Women",9823,11,"Sunday",1,0.6,1.4,1559.6
+"M-2024-2025-1-047-M",2024-11-17,"2024-2025",2024,"T-014-T","Leicester City Women","T-021-T","Manchester United Women",5405,11,"Sunday",1,0.8,1.8,3268.4
+"M-2024-2025-1-048-M",2024-11-24,"2024-2025",2024,"T-008-T","Chelsea Women","T-021-T","Manchester United Women",4264,11,"Sunday",1,3,1.8,6815.6
+"M-2024-2025-1-049-M",2024-12-08,"2024-2025",2024,"T-001-T","Arsenal Women","T-002-T","Aston Villa Women",29515,12,"Sunday",1,2,1,27835.6
+"M-2024-2025-1-050-M",2024-12-08,"2024-2025",2024,"T-008-T","Chelsea Women","T-005-T","Brighton and Hove Albion Women",3765,12,"Sunday",1,3,2,7308.2
+"M-2024-2025-1-051-M",2024-12-08,"2024-2025",2024,"T-020-T","Manchester City Women","T-014-T","Leicester City Women",2699,12,"Sunday",1,2.4,0.8,5259.8
+"M-2024-2025-1-052-M",2024-12-08,"2024-2025",2024,"T-021-T","Manchester United Women","T-017-T","Liverpool Women",4782,12,"Sunday",1,1.2,0.8,10830.4
+"M-2024-2025-1-053-M",2024-12-08,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-013-T","Everton Women",918,12,"Sunday",1,0.6,1,9010.2
+"M-2024-2025-1-054-M",2024-12-08,"2024-2025",2024,"T-030-T","West Ham United Women","T-010-T","Crystal Palace Women",1292,12,"Sunday",1,0.8,0.4,2066.2
+"M-2024-2025-1-055-M",2024-12-14,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-028-T","Tottenham Hotspur Women",2083,12,"Saturday",1,1.4,1.2,3873.2
+"M-2024-2025-1-056-M",2024-12-14,"2024-2025",2024,"T-014-T","Leicester City Women","T-008-T","Chelsea Women",2619,12,"Saturday",1,0.6,3,3307.2
+"M-2024-2025-1-057-M",2024-12-15,"2024-2025",2024,"T-002-T","Aston Villa Women","T-030-T","West Ham United Women",2494,12,"Sunday",1,0.8,1.2,4123.4
+"M-2024-2025-1-058-M",2024-12-15,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-021-T","Manchester United Women",1773,12,"Sunday",1,0.4,1.6,2236.5
+"M-2024-2025-1-059-M",2024-12-15,"2024-2025",2024,"T-013-T","Everton Women","T-020-T","Manchester City Women",1292,12,"Sunday",1,0.8,2.4,3124.8
+"M-2024-2025-1-060-M",2024-12-15,"2024-2025",2024,"T-017-T","Liverpool Women","T-001-T","Arsenal Women",5786,12,"Sunday",1,0.8,2.6,6526
+"M-2024-2025-1-061-M",2025-01-17,"2024-2025",2024,"T-017-T","Liverpool Women","T-005-T","Brighton and Hove Albion Women",2971,1,"Friday",0,0.6,1.4,6769.8
+"M-2024-2025-1-062-M",2025-01-18,"2024-2025",2024,"T-013-T","Everton Women","T-002-T","Aston Villa Women",973,1,"Saturday",1,1.4,1.4,3130.8
+"M-2024-2025-1-063-M",2025-01-19,"2024-2025",2024,"T-001-T","Arsenal Women","T-010-T","Crystal Palace Women",3576,1,"Sunday",1,2.6,0.2,33028
+"M-2024-2025-1-064-M",2025-01-19,"2024-2025",2024,"T-020-T","Manchester City Women","T-021-T","Manchester United Women",22497,1,"Sunday",1,1.8,2,4717.8
+"M-2024-2025-1-065-M",2025-01-19,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-014-T","Leicester City Women",1314,1,"Sunday",1,1.4,0.2,7194
+"M-2024-2025-1-066-M",2025-01-19,"2024-2025",2024,"T-030-T","West Ham United Women","T-008-T","Chelsea Women",2461,1,"Sunday",1,1.2,2.6,1970.8
+"M-2024-2025-1-067-M",2025-01-25,"2024-2025",2024,"T-002-T","Aston Villa Women","T-020-T","Manchester City Women",3041,1,"Saturday",1,1.6,1.2,2839.8
+"M-2024-2025-1-068-M",2025-01-26,"2024-2025",2024,"T-008-T","Chelsea Women","T-001-T","Arsenal Women",34302,1,"Sunday",1,2.6,3,7203.4
+"M-2024-2025-1-069-M",2025-01-26,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-028-T","Tottenham Hotspur Women",732,1,"Sunday",1,0.2,1.4,2143.8
+"M-2024-2025-1-070-M",2025-01-26,"2024-2025",2024,"T-014-T","Leicester City Women","T-017-T","Liverpool Women",2964,1,"Sunday",1,0.2,0.6,3278.2
+"M-2024-2025-1-071-M",2025-01-26,"2024-2025",2024,"T-021-T","Manchester United Women","T-005-T","Brighton and Hove Albion Women",3027,1,"Sunday",1,2.4,0.8,6039.4
+"M-2024-2025-1-072-M",2025-01-26,"2024-2025",2024,"T-030-T","West Ham United Women","T-013-T","Everton Women",1219,1,"Sunday",1,1.2,1.6,2093.8
+"M-2024-2025-1-073-M",2025-02-02,"2024-2025",2024,"T-002-T","Aston Villa Women","T-008-T","Chelsea Women",4324,2,"Sunday",1,1.4,2.6,2865.6
+"M-2024-2025-1-074-M",2025-02-02,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-010-T","Crystal Palace Women",2345,2,"Sunday",1,0.8,0,3864.8
+"M-2024-2025-1-075-M",2025-02-02,"2024-2025",2024,"T-013-T","Everton Women","T-014-T","Leicester City Women",784,2,"Sunday",1,1.4,0.8,3056.8
+"M-2024-2025-1-076-M",2025-02-02,"2024-2025",2024,"T-017-T","Liverpool Women","T-030-T","West Ham United Women",3166,2,"Sunday",1,0.6,1.2,6752.4
+"M-2024-2025-1-077-M",2025-02-02,"2024-2025",2024,"T-020-T","Manchester City Women","T-001-T","Arsenal Women",4922,2,"Sunday",1,1.2,2.4,8471.8
+"M-2024-2025-1-078-M",2025-02-02,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-021-T","Manchester United Women",6802,2,"Sunday",1,2,2.4,7101.2
+"M-2024-2025-1-079-M",2025-02-16,"2024-2025",2024,"T-001-T","Arsenal Women","T-028-T","Tottenham Hotspur Women",56784,2,"Sunday",1,2.4,2,25379.6
+"M-2024-2025-1-080-M",2025-02-16,"2024-2025",2024,"T-008-T","Chelsea Women","T-013-T","Everton Women",3648,2,"Sunday",1,2.6,1.4,13196.4
+"M-2024-2025-1-081-M",2025-02-16,"2024-2025",2024,"T-014-T","Leicester City Women","T-002-T","Aston Villa Women",2065,2,"Sunday",1,0.8,0.8,2838.4
+"M-2024-2025-1-082-M",2025-02-16,"2024-2025",2024,"T-020-T","Manchester City Women","T-017-T","Liverpool Women",3519,2,"Sunday",1,1.2,1.2,8793
+"M-2024-2025-1-083-M",2025-02-16,"2024-2025",2024,"T-021-T","Manchester United Women","T-010-T","Crystal Palace Women",4761,2,"Sunday",1,3,0.2,4892.6
+"M-2024-2025-1-084-M",2025-02-16,"2024-2025",2024,"T-030-T","West Ham United Women","T-005-T","Brighton and Hove Albion Women",1460,2,"Sunday",1,1.2,0.4,1977.8
+"M-2024-2025-1-085-M",2025-03-02,"2024-2025",2024,"T-001-T","Arsenal Women","T-030-T","West Ham United Women",3621,3,"Sunday",1,2.4,1.2,31640.4
+"M-2024-2025-1-086-M",2025-03-02,"2024-2025",2024,"T-002-T","Aston Villa Women","T-013-T","Everton Women",2936,3,"Sunday",1,0.8,1.4,3149
+"M-2024-2025-1-087-M",2025-03-02,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-008-T","Chelsea Women",4490,3,"Sunday",1,0.4,2.6,3903.4
+"M-2024-2025-1-088-M",2025-03-02,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-017-T","Liverpool Women",1386,3,"Sunday",1,0.2,1.2,1289.6
+"M-2024-2025-1-089-M",2025-03-02,"2024-2025",2024,"T-021-T","Manchester United Women","T-014-T","Leicester City Women",3950,3,"Sunday",1,3,1.4,4950.2
+"M-2024-2025-1-090-M",2025-03-02,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-020-T","Manchester City Women",2119,3,"Sunday",1,1.4,1.2,8020.4
+"M-2024-2025-1-091-M",2025-03-05,"2024-2025",2024,"T-008-T","Chelsea Women","T-014-T","Leicester City Women",2692,3,"Wednesday",0,2.6,1.2,13095.6
+"M-2024-2025-1-092-M",2025-03-05,"2024-2025",2024,"T-030-T","West Ham United Women","T-020-T","Manchester City Women",1267,3,"Wednesday",0,1.2,1.8,1609.8
+"M-2024-2025-1-093-M",2025-03-14,"2024-2025",2024,"T-013-T","Everton Women","T-001-T","Arsenal Women",1613,3,"Friday",0,1.4,2.4,2996.2
+"M-2024-2025-1-094-M",2025-03-14,"2024-2025",2024,"T-017-T","Liverpool Women","T-021-T","Manchester United Women",15596,3,"Friday",0,1.8,3,3888.8
+"M-2024-2025-1-095-M",2025-03-16,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-002-T","Aston Villa Women",1130,3,"Sunday",1,0.2,0.2,1333.6
+"M-2024-2025-1-096-M",2025-03-16,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-005-T","Brighton and Hove Albion Women",1425,3,"Sunday",1,1.2,0.4,8001
+"M-2024-2025-1-097-M",2025-03-22,"2024-2025",2024,"T-001-T","Arsenal Women","T-017-T","Liverpool Women",35628,3,"Saturday",1,2.4,1.8,23192.6
+"M-2024-2025-1-098-M",2025-03-22,"2024-2025",2024,"T-013-T","Everton Women","T-010-T","Crystal Palace Women",754,3,"Saturday",1,1.2,0.8,2897
+"M-2024-2025-1-099-M",2025-03-23,"2024-2025",2024,"T-002-T","Aston Villa Women","T-021-T","Manchester United Women",5038,3,"Sunday",1,0,2.4,3093.6
+"M-2024-2025-1-100-M",2025-03-23,"2024-2025",2024,"T-014-T","Leicester City Women","T-005-T","Brighton and Hove Albion Women",1832,3,"Sunday",1,1.2,1,2890.2
+"M-2024-2025-1-101-M",2025-03-23,"2024-2025",2024,"T-020-T","Manchester City Women","T-008-T","Chelsea Women",11302,3,"Sunday",1,2,2.6,8791.2
+"M-2024-2025-1-102-M",2025-03-23,"2024-2025",2024,"T-030-T","West Ham United Women","T-028-T","Tottenham Hotspur Women",1859,3,"Sunday",1,1.4,0.6,1539.8
+"M-2024-2025-1-103-M",2025-03-30,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-020-T","Manchester City Women",2480,3,"Sunday",1,1,1.4,3127.6
+"M-2024-2025-1-104-M",2025-03-30,"2024-2025",2024,"T-008-T","Chelsea Women","T-030-T","West Ham United Women",3608,3,"Sunday",1,2.6,1.4,9734.2
+"M-2024-2025-1-105-M",2025-03-30,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-001-T","Arsenal Women",2885,3,"Sunday",1,0.8,3,1104.6
+"M-2024-2025-1-106-M",2025-03-30,"2024-2025",2024,"T-014-T","Leicester City Women","T-028-T","Tottenham Hotspur Women",2527,3,"Sunday",1,1.2,0,2977
+"M-2024-2025-1-107-M",2025-03-30,"2024-2025",2024,"T-017-T","Liverpool Women","T-002-T","Aston Villa Women",3082,3,"Sunday",1,1.8,0,6406.6
+"M-2024-2025-1-108-M",2025-03-30,"2024-2025",2024,"T-021-T","Manchester United Women","T-013-T","Everton Women",3856,3,"Sunday",1,2.4,1.8,4070.6
+"M-2024-2025-1-109-M",2025-04-15,"2024-2025",2024,"T-001-T","Arsenal Women","T-014-T","Leicester City Women",5539,4,"Tuesday",0,3,1.4,25824.8
+"M-2024-2025-1-110-M",2025-04-19,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-017-T","Liverpool Women",4566,4,"Saturday",1,0.8,1.2,3207.2
+"M-2024-2025-1-111-M",2025-04-19,"2024-2025",2024,"T-030-T","West Ham United Women","T-021-T","Manchester United Women",2315,4,"Saturday",1,1.6,2.4,1653.2
+"M-2024-2025-1-112-M",2025-04-20,"2024-2025",2024,"T-020-T","Manchester City Women","T-013-T","Everton Women",2910,4,"Sunday",1,2,1.2,8987.8
+"M-2024-2025-1-113-M",2025-04-20,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-002-T","Aston Villa Women",1624,4,"Sunday",1,0.2,0.6,2515.6
+"M-2024-2025-1-114-M",2025-04-23,"2024-2025",2024,"T-008-T","Chelsea Women","T-010-T","Crystal Palace Women",1509,4,"Wednesday",0,2.2,0.6,9603
+"M-2024-2025-1-115-M",2025-04-27,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-030-T","West Ham United Women",1503,4,"Sunday",1,0.6,1.2,1581.2
+"M-2024-2025-1-116-M",2025-04-27,"2024-2025",2024,"T-013-T","Everton Women","T-005-T","Brighton and Hove Albion Women",843,4,"Sunday",1,1.4,0.8,1083.2
+"M-2024-2025-1-117-M",2025-04-27,"2024-2025",2024,"T-014-T","Leicester City Women","T-020-T","Manchester City Women",3305,4,"Sunday",1,0.8,1.6,2401.4
+"M-2024-2025-1-118-M",2025-04-27,"2024-2025",2024,"T-017-T","Liverpool Women","T-028-T","Tottenham Hotspur Women",3213,4,"Sunday",1,1.8,0.2,6120.2
+"M-2024-2025-1-119-M",2025-04-30,"2024-2025",2024,"T-002-T","Aston Villa Women","T-001-T","Arsenal Women",4590,4,"Wednesday",0,1.2,3,3566.6
+"M-2024-2025-1-120-M",2025-04-30,"2024-2025",2024,"T-021-T","Manchester United Women","T-008-T","Chelsea Women",4029,4,"Wednesday",0,2,2.2,4075.2
+"M-2024-2025-1-121-M",2025-05-04,"2024-2025",2024,"T-010-T","Crystal Palace Women","T-014-T","Leicester City Women",1217,5,"Sunday",1,0.6,0.8,1527.2
+"M-2024-2025-1-122-M",2025-05-04,"2024-2025",2024,"T-017-T","Liverpool Women","T-013-T","Everton Women",15376,5,"Sunday",1,1.4,0.8,5605.6
+"M-2024-2025-1-123-M",2025-05-04,"2024-2025",2024,"T-021-T","Manchester United Women","T-020-T","Manchester City Women",31465,5,"Sunday",1,1.4,1.6,3924.6
+"M-2024-2025-1-124-M",2025-05-04,"2024-2025",2024,"T-028-T","Tottenham Hotspur Women","T-008-T","Chelsea Women",9999,5,"Sunday",1,0.4,2.6,2656.8
+"M-2024-2025-1-125-M",2025-05-04,"2024-2025",2024,"T-030-T","West Ham United Women","T-002-T","Aston Villa Women",1628,5,"Sunday",1,1.8,1.8,1624
+"M-2024-2025-1-126-M",2025-05-05,"2024-2025",2024,"T-005-T","Brighton and Hove Albion Women","T-001-T","Arsenal Women",4786,5,"Monday",0,1.2,2.4,3192.8
+"M-2024-2025-1-127-M",2025-05-10,"2024-2025",2024,"T-001-T","Arsenal Women","T-021-T","Manchester United Women",46603,5,"Saturday",1,1.8,1.6,21029.6
+"M-2024-2025-1-128-M",2025-05-10,"2024-2025",2024,"T-002-T","Aston Villa Women","T-005-T","Brighton and Hove Albion Women",3492,5,"Saturday",1,2.4,1.2,3985.8
+"M-2024-2025-1-129-M",2025-05-10,"2024-2025",2024,"T-008-T","Chelsea Women","T-017-T","Liverpool Women",21327,5,"Saturday",1,2.6,0.8,9151.8
+"M-2024-2025-1-130-M",2025-05-10,"2024-2025",2024,"T-013-T","Everton Women","T-028-T","Tottenham Hotspur Women",891,5,"Saturday",1,1.4,0.4,993.4
+"M-2024-2025-1-131-M",2025-05-10,"2024-2025",2024,"T-014-T","Leicester City Women","T-030-T","West Ham United Women",2010,5,"Saturday",1,1,1.6,2538.6
+"M-2024-2025-1-132-M",2025-05-10,"2024-2025",2024,"T-020-T","Manchester City Women","T-010-T","Crystal Palace Women",3162,5,"Saturday",1,1.6,0.2,9030

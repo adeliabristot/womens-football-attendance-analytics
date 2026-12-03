@@ -1,0 +1,979 @@
+---
+title: "Beyond the Game: Predicting and Sustaining Attendance Growth in the Women's Super League"
+author: "Adélia Bristot"
+date: "2026-12-02"
+format:
+  html:
+    toc: true
+    number-sections: true
+    code-fold: true
+    embed-resources: true
+  typst: default
+execute:
+  warning: false
+  message: false
+engine: knitr
+---
+
+# Business Question
+
+How can Women's Super League clubs use historical match data to predict stadium attendance and develop strategies to sustain audience growth?
+
+## Decision Makers
+
+Club commercial directors, marketing managers, and league executives.
+
+## Business Objective
+
+The objective of this project is to identify attendance patterns, evaluate potential predictors of stadium attendance, and develop data-driven recommendations for sustainable audience growth in women's football.
+
+# Data Preparation
+
+```{r}
+#| label: data-preparation
+#| results: hide
+
+set.seed(42)
+
+source("01_data_cleaning.R")
+```
+
+## Dataset Overview
+
+```{r}
+#| label: dataset-overview
+
+dim(wsl_cleaned)
+head(wsl_cleaned)
+```
+# Descriptive Analytics
+
+## Summary Statistics
+
+The descriptive analysis examines attendance patterns and key numerical variables across 528 Women's Super League matches between the 2021/22 and 2024/25 seasons.
+
+```{r}
+#| label: descriptive-statistics
+
+numeric_variables <- c(
+  "attendance",
+  "home_recent_form",
+  "away_recent_form",
+  "home_historical_attendance"
+)
+
+descriptive_stats <- t(sapply(
+  wsl_cleaned[numeric_variables],
+  function(x) c(
+    Mean = mean(x, na.rm = TRUE),
+    Median = median(x, na.rm = TRUE),
+    SD = sd(x, na.rm = TRUE),
+    Minimum = min(x, na.rm = TRUE),
+    Maximum = max(x, na.rm = TRUE),
+    Range = diff(range(x, na.rm = TRUE))
+  )
+))
+
+knitr::kable(
+  round(descriptive_stats, 2),
+  caption = "Summary Statistics of Key Numerical Variables"
+)
+```
+## Attendance Across Groups
+
+Comparing attendance across seasons, clubs, and match schedules helps identify differences in audience demand and potential commercial opportunities.
+
+```{r}
+#| label: grouped-statistics
+
+attendance_stats <- function(x) {
+  c(
+    Matches = length(x),
+    Mean = mean(x),
+    Median = median(x),
+    SD = sd(x),
+    Minimum = min(x),
+    Maximum = max(x)
+  )
+}
+
+# Attendance by season
+season_stats <- aggregate(
+  attendance ~ season,
+  data = wsl_cleaned,
+  FUN = attendance_stats
+)
+
+season_stats <- do.call(data.frame, season_stats)
+
+knitr::kable(
+  season_stats,
+  digits = 2,
+  caption = "Attendance Statistics by Season"
+)
+
+# Attendance by home club
+club_stats <- aggregate(
+  attendance ~ home_team_id,
+  data = wsl_cleaned,
+  FUN = attendance_stats
+)
+
+club_stats <- do.call(data.frame, club_stats)
+
+knitr::kable(
+  club_stats,
+  digits = 2,
+  caption = "Attendance Statistics by Home Club"
+)
+
+# Attendance by match schedule
+schedule_stats <- aggregate(
+  attendance ~ is_weekend,
+  data = wsl_cleaned,
+  FUN = attendance_stats
+)
+
+schedule_stats <- do.call(data.frame, schedule_stats)
+
+schedule_stats$is_weekend <- ifelse(
+  schedule_stats$is_weekend == 1,
+  "Weekend", "Weekday"
+)
+
+knitr::kable(
+  schedule_stats,
+  digits = 2,
+  caption = "Weekend vs. Weekday Attendance"
+)
+```
+
+## Categorical Statistics
+
+Frequency distributions help identify imbalances in the dataset that may influence model performance and business interpretations.
+
+```{r}
+#| label: categorical-statistics
+
+categorical_summary <- function(x) {
+  counts <- table(x)
+
+  data.frame(
+    Category = names(counts),
+    Count = as.integer(counts),
+    Percentage = round(
+      as.numeric(prop.table(counts)) * 100, 2
+    )
+  )
+}
+
+categorical_variables <- c(
+  "season",
+  "home_team_id",
+  "away_team_id",
+  "month",
+  "day_of_week",
+  "is_weekend"
+)
+
+for (variable in categorical_variables) {
+  print(knitr::kable(
+    categorical_summary(wsl_cleaned[[variable]]),
+    caption = paste("Frequency Distribution:", variable)
+  ))
+}
+```
+## Interpretation of Descriptive Findings
+
+### Attendance Distribution
+
+Across the 528 matches analyzed, the average attendance was 5,340 spectators, while the median was considerably lower at 2,553. The standard deviation of 9,355 spectators and the difference between the minimum attendance of 242 and the maximum of 60,160 indicate substantial variability and a right-skewed distribution.
+
+From a business perspective, relying exclusively on average attendance could create unrealistic expectations for individual clubs and matches. Both mean and median attendance should therefore be considered when establishing commercial targets and operational plans.
+
+### Attendance Growth Across Seasons
+
+Average attendance increased from 1,943 spectators in 2021/22 to 7,366 in 2023/24, before declining to 6,665 in 2024/25. Despite an overall increase of approximately 243.1% across the four seasons, the most recent season experienced a decline of 9.5%.
+
+This finding suggests that audience growth cannot be taken for granted. Commercial departments should focus not only on attracting new spectators but also on developing strategies that encourage consistent attendance and long-term fan engagement.
+
+### Differences Across Clubs
+
+Arsenal recorded an average home attendance of 19,335 spectators, compared with 8,022 for Manchester United and 6,908 for Chelsea. However, Arsenal's median attendance was only 3,985, demonstrating how exceptionally large crowds can influence average attendance figures.
+
+These differences highlight the importance of developing club-specific commercial strategies rather than applying identical attendance targets across the league. Historical attendance should also be interpreted alongside differences in stadium infrastructure, investment, and marketing resources, which are not directly measured in this dataset.
+
+### Match Scheduling
+
+Weekend matches recorded an average attendance of 5,449 spectators, approximately 23.7% higher than the weekday average of 4,407. However, median attendance was remarkably similar, at 2,555 and 2,523 spectators, respectively.
+
+Furthermore, 89.58% of the matches were played on weekends, creating a substantial imbalance between the two categories. Consequently, these descriptive results do not establish that weekend scheduling directly increases attendance.
+
+### Implications for Predictive Modeling
+
+The substantial differences in attendance across clubs, seasons, and individual matches suggest that a single league-wide average may be insufficient for accurate forecasting. Recent team performance, historical home attendance, and calendar-related variables will therefore be evaluated as potential predictors.
+
+Given the skewed attendance distribution, the predictive models will be evaluated using multiple performance metrics to assess both typical prediction errors and sensitivity to exceptionally large crowds.
+
+# Exploratory Data Analysis
+
+## Attendance Trends Across Seasons
+
+```{r}
+#| label: fig-season-trend
+#| fig-cap: "Mean and median attendance by WSL season"
+#| fig-width: 9
+#| fig-height: 5
+
+plot(
+  seq_len(nrow(season_stats)),
+  season_stats$attendance.Mean,
+  type = "o",
+  col = "#153B50",
+  lwd = 3,
+  pch = 19,
+  xaxt = "n",
+  ylim = c(0, max(season_stats$attendance.Mean) * 1.15),
+  xlab = "Season",
+  ylab = "Spectators per Match",
+  main = "WSL Attendance Growth by Season"
+)
+
+axis(
+  1,
+  at = seq_len(nrow(season_stats)),
+  labels = season_stats$season
+)
+
+lines(
+  seq_len(nrow(season_stats)),
+  season_stats$attendance.Median,
+  type = "o",
+  col = "#2A9D8F",
+  lwd = 3,
+  pch = 17
+)
+
+legend(
+  "topleft",
+  legend = c("Mean", "Median"),
+  col = c("#153B50", "#2A9D8F"),
+  lwd = 3,
+  pch = c(19, 17),
+  bty = "n"
+)
+```
+
+## Attendance Distribution
+
+```{r}
+#| label: fig-attendance-distribution
+#| fig-cap: "Distribution of match attendance across 528 WSL fixtures"
+#| fig-width: 9
+#| fig-height: 5
+
+hist(
+  wsl_cleaned$attendance,
+  breaks = 30,
+  col = "#2A9D8F",
+  border = "white",
+  main = "Distribution of WSL Match Attendance",
+  xlab = "Spectators per Match",
+  ylab = "Number of Matches"
+)
+
+abline(
+  v = mean(wsl_cleaned$attendance),
+  col = "#E76F51",
+  lwd = 3,
+  lty = 2
+)
+
+abline(
+  v = median(wsl_cleaned$attendance),
+  col = "#153B50",
+  lwd = 3,
+  lty = 2
+)
+
+legend(
+  "topright",
+  legend = c("Mean", "Median"),
+  col = c("#E76F51", "#153B50"),
+  lwd = 3,
+  lty = 2,
+  bty = "n"
+)
+```
+## Attendance by Home Club
+
+```{r}
+#| label: fig-club-attendance
+#| fig-cap: "Average home attendance by WSL club"
+#| fig-width: 10
+#| fig-height: 8
+
+club_plot <- aggregate(
+  attendance ~ home_team_name,
+  data = wsl_cleaned,
+  FUN = mean
+)
+
+club_plot <- club_plot[order(club_plot$attendance), ]
+
+old_par <- par(mar = c(5, 17, 4, 2))
+
+barplot(
+  club_plot$attendance,
+  names.arg = club_plot$home_team_name,
+  horiz = TRUE,
+  las = 1,
+  col = "#2A9D8F",
+  border = NA,
+  xlab = "Average Spectators per Match",
+  main = "Average Home Attendance by Club",
+  cex.names = 0.8
+)
+
+par(old_par)
+```
+
+The differences across clubs reinforce the need for individualized commercial strategies. However, differences in stadium capacity and historical investment must be considered before interpreting attendance as a direct measure of market potential.
+
+## Attendance by Match Schedule
+
+```{r}
+#| label: fig-schedule-attendance
+#| fig-cap: "Attendance distribution for weekday and weekend matches"
+#| fig-width: 9
+#| fig-height: 5
+
+boxplot(
+  attendance ~ factor(
+    is_weekend,
+    levels = c(0, 1),
+    labels = c("Weekday", "Weekend")
+  ),
+  data = wsl_cleaned,
+  col = c("#153B50", "#2A9D8F"),
+  main = "Weekday vs. Weekend Attendance",
+  xlab = "Match Schedule",
+  ylab = "Spectators per Match",
+  outline = TRUE
+)
+```
+
+Although weekend matches recorded higher average attendance, the similarity between median attendance values suggests that exceptionally large crowds may contribute substantially to this difference. Scheduling decisions should therefore consider additional match characteristics rather than relying exclusively on the day of the week.
+
+## Correlation Analysis
+
+Correlation analysis evaluates the strength and direction of linear relationships between attendance and potential numerical predictors.
+
+```{r}
+#| label: fig-correlation
+#| fig-cap: "Correlation matrix of attendance and numerical predictors"
+#| fig-width: 9
+#| fig-height: 8
+
+correlation_data <- wsl_cleaned[, c(
+  "attendance",
+  "season_year",
+  "is_weekend",
+  "home_recent_form",
+  "away_recent_form",
+  "home_historical_attendance"
+)]
+
+names(correlation_data) <- c(
+  "Attendance",
+  "Season",
+  "Weekend",
+  "Home Form",
+  "Away Form",
+  "Historical Attendance"
+)
+
+correlation_matrix <- cor(
+  correlation_data,
+  use = "pairwise.complete.obs"
+)
+
+knitr::kable(
+  round(correlation_matrix, 3),
+  caption = "Pearson Correlation Matrix"
+)
+
+n <- ncol(correlation_matrix)
+
+old_par <- par(mar = c(11, 11, 4, 2))
+
+image(
+  1:n,
+  1:n,
+  correlation_matrix,
+  col = colorRampPalette(
+    c("#E76F51", "white", "#153B50")
+  )(100),
+  zlim = c(-1, 1),
+  axes = FALSE,
+  xlab = "",
+  ylab = "",
+  main = "Correlation Between Attendance and Predictors"
+)
+
+axis(1, at = 1:n,
+     labels = colnames(correlation_matrix),
+     las = 2, cex.axis = 0.8)
+
+axis(2, at = 1:n,
+     labels = rownames(correlation_matrix),
+     las = 2, cex.axis = 0.8)
+
+for (i in 1:n) {
+  for (j in 1:n) {
+    text(
+      i, j,
+      labels = sprintf("%.2f", correlation_matrix[i, j]),
+      col = ifelse(
+        abs(correlation_matrix[i, j]) > 0.65,
+        "white", "black"
+      ),
+      cex = 0.9
+    )
+  }
+}
+
+par(old_par)
+```
+
+Correlation does not imply causation. Variables with weak linear correlations may still contribute to predictive performance through nonlinear relationships or interactions with other predictors.
+
+Historical home attendance demonstrated the strongest positive linear correlation with match attendance (r = 0.444), followed by recent home team performance (r = 0.265), season (r = 0.193), and recent away team performance (r = 0.154).
+
+Weekend scheduling demonstrated a negligible linear correlation with attendance (r = 0.034). These results suggest that club-specific historical characteristics may be more informative than scheduling alone. However, predictive performance must be evaluated using unseen data.
+
+# Predictive Analytics
+
+## Training and Testing Strategy
+
+A chronological 75/25 split was selected as the primary evaluation strategy to simulate realistic forecasting conditions.
+
+The first three seasons are used for model training, while the 2024/25 season is reserved for testing. Historical predictors are updated using information available before each match, representing a rolling pre-match forecasting scenario.
+
+```{r}
+#| label: train-test-split
+
+set.seed(42)
+
+train_data <- subset(
+  wsl_cleaned,
+  season_year < 2024
+)
+
+test_data <- subset(
+  wsl_cleaned,
+  season_year == 2024
+)
+
+split_summary <- data.frame(
+  Dataset = c("Training", "Testing"),
+  Matches = c(
+    nrow(train_data),
+    nrow(test_data)
+  ),
+  Percentage = c(
+    nrow(train_data),
+    nrow(test_data)
+  ) / nrow(wsl_cleaned) * 100
+)
+
+knitr::kable(
+  split_summary,
+  digits = 2,
+  caption = "Training and Testing Dataset Split"
+)
+
+stopifnot(
+  max(train_data$date) < min(test_data$date)
+)
+```
+## Missing Values Treatment
+
+Missing predictor values are replaced using median imputation. The median is preferred because it is less sensitive to extreme observations, particularly in historical attendance.
+
+Imputation values are calculated exclusively from the training dataset and subsequently applied to both training and testing datasets to prevent data leakage.
+
+```{r}
+#| label: missing-values-treatment
+
+predictors <- c(
+  "season_year",
+  "month",
+  "is_weekend",
+  "home_recent_form",
+  "away_recent_form",
+  "home_historical_attendance"
+)
+
+imputation_values <- sapply(
+  train_data[predictors],
+  median,
+  na.rm = TRUE
+)
+
+for (variable in predictors) {
+  train_data[[variable]][
+    is.na(train_data[[variable]])
+  ] <- imputation_values[[variable]]
+
+  test_data[[variable]][
+    is.na(test_data[[variable]])
+  ] <- imputation_values[[variable]]
+}
+
+missing_check <- data.frame(
+  Variable = predictors,
+  Training_Missing = colSums(
+    is.na(train_data[predictors])
+  ),
+  Testing_Missing = colSums(
+    is.na(test_data[predictors])
+  )
+)
+
+knitr::kable(
+  missing_check,
+  caption = "Missing Values After Imputation"
+)
+
+stopifnot(
+  !anyNA(train_data[predictors]),
+  !anyNA(test_data[predictors])
+)
+```
+
+Match identifiers and team identifiers are excluded as direct numerical predictors because their assigned values do not represent meaningful numerical relationships. Recent performance and historical home attendance provide measurable club-specific characteristics instead.
+
+## Baseline Model
+
+The baseline model predicts attendance using the average match attendance observed in the training dataset. It provides a reference point against which more sophisticated predictive models will be evaluated.
+
+```{r}
+#| label: baseline-model
+
+baseline_mean <- mean(train_data$attendance)
+
+baseline_predictions <- rep(
+  baseline_mean,
+  nrow(test_data)
+)
+
+baseline_summary <- data.frame(
+  Model = "Historical Mean Baseline",
+  Predicted_Attendance = round(baseline_mean, 2),
+  Test_Matches = length(baseline_predictions)
+)
+
+knitr::kable(
+  baseline_summary,
+  caption = "Baseline Model Summary"
+)
+```
+
+The baseline assumes that every upcoming match will attract the same number of spectators, regardless of the participating clubs, recent performance, or match schedule.
+
+Although this approach is simple, it establishes a meaningful minimum performance standard. More complex models should demonstrate measurable improvements over this benchmark before being considered for business implementation.
+
+## Multiple Linear Regression
+
+Multiple linear regression was selected because the target variable, match attendance, is continuous. This model provides an interpretable approach to estimating the relationship between attendance and multiple predictors simultaneously.
+
+```{r}
+#| label: linear-regression
+
+model_formula <- attendance ~
+  season_year +
+  month +
+  is_weekend +
+  home_recent_form +
+  away_recent_form +
+  home_historical_attendance
+
+linear_model <- lm(
+  model_formula,
+  data = train_data
+)
+
+linear_predictions <- predict(
+  linear_model,
+  newdata = test_data
+)
+
+# Attendance cannot be negative
+linear_predictions <- pmax(
+  linear_predictions, 0
+)
+
+# Model summary
+summary(linear_model)
+
+# Regression coefficients
+coefficient_table <- as.data.frame(
+  summary(linear_model)$coefficients
+)
+
+knitr::kable(
+  coefficient_table,
+  digits = 4,
+  caption = "Multiple Linear Regression Coefficients"
+)
+```
+
+The regression coefficients estimate the expected change in attendance associated with each predictor while holding the remaining variables constant.
+
+Negative predictions are constrained to zero because negative attendance is not operationally meaningful.
+
+Although multiple linear regression offers interpretability, its ability to capture complex nonlinear relationships is limited. Therefore, its predictive performance will be compared with a Random Forest regression model.
+
+## Random Forest Regression
+
+Random Forest regression was selected to capture nonlinear relationships and interactions between attendance predictors that may not be adequately represented by multiple linear regression.
+
+```{r}
+#| label: random-forest
+
+library(randomForest)
+
+set.seed(42)
+
+rf_model <- randomForest(
+  model_formula,
+  data = train_data,
+  ntree = 500,
+  mtry = 2,
+  nodesize = 5,
+  importance = TRUE
+)
+
+rf_predictions <- predict(
+  rf_model,
+  newdata = test_data
+)
+
+print(rf_model)
+
+# Variable importance
+rf_importance <- as.data.frame(
+  importance(rf_model)
+)
+
+knitr::kable(
+  rf_importance,
+  digits = 3,
+  caption = "Random Forest Variable Importance"
+)
+```
+
+The model combines 500 regression trees to produce attendance forecasts. Random sampling and predictor selection introduce diversity among trees, helping reduce overfitting compared with a single decision tree.
+
+Variable importance measures are used to identify which predictors contribute most to the model's predictive performance. However, predictive importance should not be interpreted as evidence of causality.
+
+# Model Evaluation
+
+## Predictive Performance Metrics
+
+All models are evaluated using the same unseen test dataset. Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and the coefficient of determination (R-squared) are used to assess predictive performance.
+
+```{r}
+#| label: model-evaluation
+
+evaluate_model <- function(actual, predicted) {
+  c(
+    MAE = mean(abs(actual - predicted)),
+    RMSE = sqrt(mean((actual - predicted)^2)),
+    R2 = 1 - (
+      sum((actual - predicted)^2) /
+      sum((actual - mean(actual))^2)
+    )
+  )
+}
+
+actual_attendance <- test_data$attendance
+
+model_results <- rbind(
+  "Historical Mean Baseline" = evaluate_model(
+    actual_attendance,
+    baseline_predictions
+  ),
+  "Multiple Linear Regression" = evaluate_model(
+    actual_attendance,
+    linear_predictions
+  ),
+  "Random Forest Regression" = evaluate_model(
+    actual_attendance,
+    rf_predictions
+  )
+)
+
+model_results <- as.data.frame(model_results)
+
+model_results$MAE_Improvement_Percent <- (
+  1 - model_results$MAE / model_results$MAE[1]
+) * 100
+
+model_results$RMSE_Improvement_Percent <- (
+  1 - model_results$RMSE / model_results$RMSE[1]
+) * 100
+
+knitr::kable(
+  model_results,
+  digits = 3,
+  caption = "Predictive Model Performance on Unseen Data"
+)
+```
+
+MAE provides an intuitive measure of the average prediction error in spectators. RMSE assigns greater penalties to large prediction errors, which are particularly relevant for stadium capacity and operational planning.
+
+R-squared measures predictive performance relative to the variability of observed attendance in the test dataset. Negative values indicate that predictions perform worse than a constant prediction based on the test-set mean.
+
+Percentage improvements relative to the historical mean baseline are calculated to assess whether model complexity delivers measurable predictive value.
+
+## Interpretation of Predictive Results
+
+### Model Performance Comparison
+
+Random Forest regression achieved the strongest predictive performance across all three evaluation metrics on the 132 matches from the 2024/25 season.
+
+Compared with the historical mean baseline, Random Forest reduced MAE by 9.63% and RMSE by 30.82%. Its test-set R-squared of 0.507 indicates that the model accounted for approximately 50.7% of observed attendance variability relative to the test-set mean benchmark.
+
+Multiple linear regression produced mixed results. Although it reduced RMSE by 17.51%, its MAE increased by 22.19% compared with the baseline. This suggests that the linear model reduced the impact of some large prediction errors but performed worse in terms of average absolute error.
+
+### Key Predictors
+
+Historical home attendance emerged as the most important predictor according to Random Forest permutation importance, followed by season and recent home team performance.
+
+The multiple linear regression model also identified statistically significant positive associations between attendance and historical home attendance, season, and recent performance of both participating teams.
+
+Weekend scheduling and month did not demonstrate consistent predictive contributions. These findings suggest that commercial departments should prioritize club-specific attendance patterns rather than relying exclusively on calendar-based assumptions.
+
+### Business Implications
+
+Although Random Forest outperformed the alternative models, its mean absolute error of approximately 4,762 spectators remains substantial. Therefore, the model should be considered a preliminary decision-support tool rather than a fully reliable operational forecasting system.
+
+Additional variables, including stadium capacity, venue selection, ticket prices, promotional campaigns, rivalry intensity, and broadcasting schedules, could potentially improve predictive accuracy. However, their contributions would need to be validated empirically.
+
+The results demonstrate that historical match data contain useful predictive information, while also highlighting the limitations of forecasting attendance without broader commercial and contextual data.
+
+## Model Performance Visualization
+
+```{r}
+#| label: fig-model-comparison
+#| fig-cap: "Comparison of predictive model errors"
+#| fig-width: 9
+#| fig-height: 6
+
+error_matrix <- t(
+  as.matrix(model_results[, c("MAE", "RMSE")])
+)
+
+barplot(
+  error_matrix,
+  beside = TRUE,
+  col = c("#153B50", "#2A9D8F"),
+  names.arg = c(
+    "Baseline",
+    "Linear Regression",
+    "Random Forest"
+  ),
+  ylim = c(0, max(error_matrix) * 1.25),
+  main = "Predictive Model Performance",
+  xlab = "Model",
+  ylab = "Prediction Error (Spectators)",
+  border = NA
+)
+
+legend(
+  "topright",
+  legend = c("MAE", "RMSE"),
+  fill = c("#153B50", "#2A9D8F"),
+  bty = "n"
+)
+```
+
+## Actual vs. Predicted Attendance
+
+```{r}
+#| label: fig-actual-predicted
+#| fig-cap: "Actual versus predicted attendance using Random Forest"
+#| fig-width: 8
+#| fig-height: 7
+
+plot_limit <- max(
+  actual_attendance,
+  rf_predictions
+)
+
+plot(
+  actual_attendance,
+  rf_predictions,
+  pch = 19,
+  col = adjustcolor("#2A9D8F", alpha.f = 0.65),
+  xlim = c(0, plot_limit),
+  ylim = c(0, plot_limit),
+  asp = 1,
+  main = "Random Forest: Actual vs. Predicted Attendance",
+  xlab = "Actual Attendance (Spectators)",
+  ylab = "Predicted Attendance (Spectators)"
+)
+
+abline(
+  a = 0,
+  b = 1,
+  col = "#E76F51",
+  lwd = 2,
+  lty = 2
+)
+```
+
+The diagonal reference line represents perfect predictions. Observations above the line indicate overestimation, while observations below the line indicate underestimation. Greater distances from the line represent larger prediction errors.
+
+## Complementary Random Split Validation
+
+A complementary random 75/25 train-test split is conducted using a fixed random seed to assess model performance under an alternative evaluation strategy.
+
+Unlike chronological validation, random splitting may mix observations from different seasons. Therefore, its results should not be interpreted as equivalent to forecasting future matches.
+
+```{r}
+#| label: random-split-validation
+
+set.seed(42)
+
+random_indices <- sample(
+  seq_len(nrow(wsl_cleaned)),
+  size = floor(0.75 * nrow(wsl_cleaned))
+)
+
+random_train <- wsl_cleaned[random_indices, ]
+random_test <- wsl_cleaned[-random_indices, ]
+
+# Training-only median imputation
+
+for (variable in predictors) {
+  median_value <- median(
+    random_train[[variable]],
+    na.rm = TRUE
+  )
+
+  random_train[[variable]][
+    is.na(random_train[[variable]])
+  ] <- median_value
+
+  random_test[[variable]][
+    is.na(random_test[[variable]])
+  ] <- median_value
+}
+
+# Baseline
+
+random_baseline <- rep(
+  mean(random_train$attendance),
+  nrow(random_test)
+)
+
+# Linear regression
+
+random_lm <- lm(
+  model_formula,
+  data = random_train
+)
+
+random_lm_predictions <- pmax(
+  predict(random_lm, newdata = random_test),
+  0
+)
+
+# Random Forest
+
+set.seed(42)
+
+random_rf <- randomForest(
+  model_formula,
+  data = random_train,
+  ntree = 500,
+  mtry = 2,
+  nodesize = 5
+)
+
+random_rf_predictions <- predict(
+  random_rf,
+  newdata = random_test
+)
+
+# Model evaluation
+
+random_results <- rbind(
+  "Historical Mean Baseline" = evaluate_model(
+    random_test$attendance,
+    random_baseline
+  ),
+  "Multiple Linear Regression" = evaluate_model(
+    random_test$attendance,
+    random_lm_predictions
+  ),
+  "Random Forest Regression" = evaluate_model(
+    random_test$attendance,
+    random_rf_predictions
+  )
+)
+
+knitr::kable(
+  random_results,
+  digits = 3,
+  caption = "Complementary Random Split Model Performance"
+)
+```
+
+Random split validation is used as a supplementary diagnostic rather than the primary forecasting benchmark. Because historical predictors and match outcomes are temporally related, randomly splitting observations may produce optimistic performance estimates.
+
+Chronological validation remains the preferred approach for evaluating real-world future attendance forecasting.
+
+# Ethical Considerations and Limitations
+
+## Historical Bias and Investment Inequality
+
+Historical attendance reflects not only spectator demand but also previous investment decisions, stadium availability, marketing exposure, and institutional support for women's football.
+
+A model trained on historical attendance may therefore reproduce existing inequalities. Clubs that have historically received fewer resources may generate lower attendance predictions, potentially reinforcing decisions to allocate fewer resources to them.
+
+This creates a negative feedback loop in which limited investment contributes to lower attendance, lower attendance generates lower forecasts, and lower forecasts justify continued underinvestment.
+
+To mitigate this risk, attendance predictions should never be used as the sole justification for reducing investment in women's football.
+
+## Data Limitations
+
+The dataset contains several limitations that may affect predictive accuracy:
+
+- Absence of stadium capacity and venue information.
+- Absence of ticket prices and promotional campaign data.
+- Limited information about broadcasting schedules and competing sporting events.
+- Absence of weather conditions and spectator demographics.
+- Unequal representation of clubs due to promotion and relegation.
+- Limited historical coverage, with four complete seasons included in the modeling dataset.
+
+Recorded attendance represents realized attendance rather than total potential demand. A sold-out stadium, for example, may prevent additional spectators from attending, regardless of their interest.
+
+Consequently, low recorded attendance should not automatically be interpreted as low market potential.
+
+## Privacy and Responsible Data Use
+
+The analysis relies on publicly available match-level information and does not require personally identifiable spectator data.
+
+Future integration of ticketing systems or customer databases should follow appropriate data protection principles, including data minimization, secure storage, and responsible access management.
+
+## Responsible Model Implementation
+
+Predictive models should complement, rather than replace, human judgment. Commercial directors should combine attendance forecasts with contextual knowledge, venue information, marketing strategies, and organizational objectives.
+
+Model performance should be monitored across clubs, attendance levels, and seasons to identify systematic overestimation or underestimation.
+
+The objective of attendance forecasting should be to support sustainable audience growth, improve resource planning, and expand opportunities within women's football rather than reinforce historical disparities.

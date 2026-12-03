@@ -1,0 +1,16 @@
+"variable","description","type","units","source","missing_count","missing_percent"
+"match_id","Unique match identifier","Identifier","ID","EWF Database - ewf_matches.csv",0,0
+"date","Date of the match","Date","YYYY-MM-DD","EWF Database - ewf_matches.csv",0,0
+"season","Competition season","Categorical","Season","EWF Database - ewf_matches.csv",0,0
+"season_year","Starting year of the season","Integer","Year","EWF Database - ewf_matches.csv",0,0
+"home_team_id","Unique home club identifier","Categorical","ID","EWF Database - ewf_matches.csv",0,0
+"home_team_name","Home club name","Categorical","Club name","EWF Database - ewf_matches.csv",0,0
+"away_team_id","Unique away club identifier","Categorical","ID","EWF Database - ewf_matches.csv",0,0
+"away_team_name","Away club name","Categorical","Club name","EWF Database - ewf_matches.csv",0,0
+"attendance","Number of spectators attending the match","Integer","Spectators","EWF Database - ewf_matches.csv",0,0
+"month","Calendar month of the match","Categorical","Month (1-12)","Derived from match date",0,0
+"day_of_week","Day of the week","Categorical","Weekday","Derived from match date",0,0
+"is_weekend","Weekend match indicator","Binary","0 or 1","Derived from match date",0,0
+"home_recent_form","Average points in up to five previous WSL matches for the home team","Numeric","Points per match","Derived from historical match results",0,0
+"away_recent_form","Average points in up to five previous WSL matches for the away team","Numeric","Points per match","Derived from historical match results",2,0.38
+"home_historical_attendance","Average attendance across up to five previous home WSL matches with recorded attendance","Numeric","Spectators per match","Derived from historical home attendance",3,0.57

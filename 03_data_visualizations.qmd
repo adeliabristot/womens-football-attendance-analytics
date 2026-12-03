@@ -1,0 +1,559 @@
+---
+title: "Beyond the Game"
+subtitle: "Women's Super League — Attendance Data Visualizations"
+author: "Adélia Bristot"
+date: "2026-12-02"
+format:
+  html:
+    toc: true
+    number-sections: true
+    embed-resources: true
+    theme: flatly
+  typst: default
+execute:
+  echo: false
+  warning: false
+  message: false
+engine: knitr
+---
+
+# Introduction
+
+This visual report presents key attendance patterns and predictive modeling results from 528 Women's Super League matches across four seasons, from 2021/22 to 2024/25.
+
+The visualizations are designed to support commercial directors, marketing managers, and league executives in developing strategies for sustainable audience growth.
+
+```{r}
+#| label: setup
+#| results: hide
+
+set.seed(42)
+
+source("01_data_cleaning.R")
+
+library(randomForest)
+```
+# Attendance Growth Across Seasons
+
+```{r}
+#| label: fig-season-growth
+#| fig-width: 9
+#| fig-height: 5.5
+#| fig-cap: "Mean and median match attendance by season."
+
+season_mean <- aggregate(
+  attendance ~ season,
+  data = wsl_cleaned,
+  FUN = mean
+)
+
+season_median <- aggregate(
+  attendance ~ season,
+  data = wsl_cleaned,
+  FUN = median
+)
+
+x <- seq_len(nrow(season_mean))
+
+plot(
+  x,
+  season_mean$attendance,
+  type = "o",
+  pch = 19,
+  lwd = 3,
+  col = "#2A9D8F",
+  xaxt = "n",
+  ylim = c(0, 9000),
+  xlab = "Season",
+  ylab = "Spectators per Match",
+  main = "WSL Attendance Growth",
+  bty = "l"
+)
+
+axis(1, at = x, labels = season_mean$season)
+
+lines(
+  x,
+  season_median$attendance,
+  type = "o",
+  pch = 19,
+  lwd = 3,
+  col = "#153B50"
+)
+
+text(
+  x,
+  season_mean$attendance,
+  labels = format(
+    round(season_mean$attendance),
+    big.mark = ","
+  ),
+  pos = 3,
+  col = "#2A9D8F"
+)
+
+legend(
+  "topleft",
+  legend = c("Mean Attendance", "Median Attendance"),
+  col = c("#2A9D8F", "#153B50"),
+  lwd = 3,
+  pch = 19,
+  bty = "n"
+)
+```
+
+**Key finding:** Average match attendance increased by approximately 243.1% between 2021/22 and 2024/25. However, attendance declined by 9.5% in the final season, highlighting the importance of converting rapid audience growth into sustainable long-term engagement.
+
+# Attendance Distribution
+
+```{r}
+#| label: fig-attendance-distribution
+#| fig-width: 9
+#| fig-height: 5.5
+#| fig-cap: "Distribution of attendance across 528 WSL matches."
+
+hist(
+  wsl_cleaned$attendance,
+  breaks = seq(0, 65000, by = 2500),
+  col = "#2A9D8F",
+  border = "white",
+  main = "Distribution of Match Attendance",
+  xlab = "Spectators per Match",
+  ylab = "Number of Matches",
+  xaxt = "n"
+)
+
+axis(
+  1,
+  at = seq(0, 60000, by = 10000),
+  labels = format(
+    seq(0, 60000, by = 10000),
+    big.mark = ","
+  )
+)
+
+abline(
+  v = mean(wsl_cleaned$attendance),
+  col = "#E76F51",
+  lwd = 3,
+  lty = 2
+)
+
+abline(
+  v = median(wsl_cleaned$attendance),
+  col = "#153B50",
+  lwd = 3,
+  lty = 2
+)
+
+legend(
+  "topright",
+  legend = c("Mean: 5,340", "Median: 2,553"),
+  col = c("#E76F51", "#153B50"),
+  lwd = 3,
+  lty = 2,
+  bty = "n"
+)
+```
+
+**Key finding:** The attendance distribution is strongly right-skewed. The average attendance of 5,340 spectators is more than twice the median of 2,553. High-attendance fixtures substantially influence the league average.
+
+**Business implication:** Commercial directors should distinguish typical matches from exceptional high-demand fixtures when planning stadium capacity, staffing, ticketing, and promotional campaigns.
+
+# Attendance by Home Club
+
+```{r}
+#| label: fig-club-attendance
+#| fig-width: 10
+#| fig-height: 7
+#| fig-cap: "Average home attendance by WSL club."
+
+club_mean <- aggregate(
+  attendance ~ home_team_id,
+  data = wsl_cleaned,
+  FUN = mean
+)
+
+club_mean$club <- wsl_cleaned$home_team_name[
+  match(
+    club_mean$home_team_id,
+    wsl_cleaned$home_team_id
+  )
+]
+
+club_mean$club <- sub(
+  " Women$",
+  "",
+  club_mean$club
+)
+
+club_mean <- club_mean[
+  order(club_mean$attendance),
+]
+
+club_colors <- ifelse(
+  club_mean$attendance == max(club_mean$attendance),
+  "#E76F51",
+  "#2A9D8F"
+)
+
+par(mar = c(5, 12, 4, 3))
+
+bar_positions <- barplot(
+  club_mean$attendance,
+  names.arg = club_mean$club,
+  horiz = TRUE,
+  las = 1,
+  col = club_colors,
+  border = NA,
+  xlim = c(0, max(club_mean$attendance) * 1.25),
+  main = "Average Home Attendance by Club",
+  xlab = "Spectators per Match",
+  cex.names = 0.85
+)
+
+text(
+  club_mean$attendance,
+  bar_positions,
+  labels = format(
+    round(club_mean$attendance),
+    big.mark = ","
+  ),
+  pos = 4,
+  cex = 0.8,
+  col = "#153B50"
+)
+
+abline(
+  v = mean(wsl_cleaned$attendance),
+  col = "#153B50",
+  lwd = 2,
+  lty = 2
+)
+```
+
+**Key finding:** Arsenal recorded the highest average home attendance, with approximately 19,335 spectators per match, substantially exceeding the league-wide average of 5,340.
+
+**Business implication:** Clubs should investigate the commercial practices of high-attendance teams while accounting for differences in stadium capacity, historical investment, and local market conditions. Lower attendance should not automatically be interpreted as limited growth potential.
+
+The dashed line represents the overall match attendance average.
+
+# Attendance by Match Schedule
+
+```{r}
+#| label: fig-match-schedule
+#| fig-width: 8
+#| fig-height: 6
+#| fig-cap: "Attendance distribution by match scheduling category."
+
+schedule_group <- factor(
+  wsl_cleaned$is_weekend,
+  levels = c(0, 1),
+  labels = c("Weekday", "Weekend")
+)
+
+boxplot(
+  attendance ~ schedule_group,
+  data = wsl_cleaned,
+  col = c("#153B50", "#2A9D8F"),
+  border = "#153B50",
+  main = "Weekday vs. Weekend Attendance",
+  xlab = "Match Schedule",
+  ylab = "Spectators per Match",
+  pch = 19,
+  outcol = "#E76F51",
+  outline = TRUE
+)
+```
+
+**Key finding:** Weekend matches recorded an average attendance of 5,449 spectators, compared with 4,407 for weekday matches. However, median attendance differed by only 32 spectators.
+
+**Business implication:** Although weekend fixtures attract higher average attendance, scheduling alone may not be sufficient to increase audience demand. Commercial departments should also consider opponent attractiveness, venue selection, and promotional strategies.
+
+Approximately 89.6% of the matches were played on weekends, creating an imbalance that should be considered when interpreting these results.
+
+# Correlation Analysis
+
+```{r}
+#| label: fig-correlation-heatmap
+#| fig-width: 9
+#| fig-height: 8
+#| fig-cap: "Pearson correlation matrix of attendance and predictive variables."
+
+correlation_variables <- c(
+  "attendance",
+  "season_year",
+  "is_weekend",
+  "home_recent_form",
+  "away_recent_form",
+  "home_historical_attendance"
+)
+
+cor_matrix <- cor(
+  wsl_cleaned[correlation_variables],
+  use = "pairwise.complete.obs"
+)
+
+variable_labels <- c(
+  "Attendance",
+  "Season",
+  "Weekend",
+  "Home Form",
+  "Away Form",
+  "Historical Attendance"
+)
+
+n <- ncol(cor_matrix)
+
+heatmap_colors <- colorRampPalette(
+  c("#E76F51", "#FFFFFF", "#2A9D8F")
+)(101)
+
+par(mar = c(11, 11, 4, 2))
+
+image(
+  1:n,
+  1:n,
+  cor_matrix[, n:1],
+  col = heatmap_colors,
+  zlim = c(-1, 1),
+  axes = FALSE,
+  xlab = "",
+  ylab = "",
+  main = "Correlation Between Attendance Predictors"
+)
+
+axis(
+  1,
+  at = 1:n,
+  labels = variable_labels,
+  las = 2,
+  tick = FALSE
+)
+
+axis(
+  2,
+  at = 1:n,
+  labels = rev(variable_labels),
+  las = 2,
+  tick = FALSE
+)
+
+for (i in 1:n) {
+  for (j in 1:n) {
+    text(
+      i,
+      n - j + 1,
+      labels = sprintf("%.2f", cor_matrix[i, j]),
+      col = "#153B50",
+      font = 2,
+      cex = 0.9
+    )
+  }
+}
+
+box()
+```
+
+**Key finding:** Historical attendance provides useful information about future match attendance. Calendar variables and team performance should be interpreted alongside club-specific historical patterns.
+
+**Business implication:** Commercial departments should maintain detailed historical attendance records while collecting additional contextual variables to improve forecasting.
+
+Correlation measures linear association and does not establish causation.
+
+# Predictive Model Performance
+
+```{r}
+#| label: model-setup
+#| results: hide
+
+set.seed(42)
+
+train_data <- subset(wsl_cleaned, season_year < 2024)
+test_data <- subset(wsl_cleaned, season_year == 2024)
+
+predictors <- c(
+  "season_year",
+  "month",
+  "is_weekend",
+  "home_recent_form",
+  "away_recent_form",
+  "home_historical_attendance"
+)
+
+for (variable in predictors) {
+
+  median_value <- median(
+    train_data[[variable]],
+    na.rm = TRUE
+  )
+
+  train_data[[variable]][
+    is.na(train_data[[variable]])
+  ] <- median_value
+
+  test_data[[variable]][
+    is.na(test_data[[variable]])
+  ] <- median_value
+}
+
+model_formula <- attendance ~ season_year +
+  month + is_weekend + home_recent_form +
+  away_recent_form + home_historical_attendance
+
+baseline_predictions <- rep(
+  mean(train_data$attendance),
+  nrow(test_data)
+)
+
+linear_model <- lm(
+  model_formula,
+  data = train_data
+)
+
+linear_predictions <- pmax(
+  predict(linear_model, newdata = test_data),
+  0
+)
+
+set.seed(42)
+
+rf_model <- randomForest(
+  model_formula,
+  data = train_data,
+  ntree = 500,
+  mtry = 2,
+  nodesize = 5,
+  importance = TRUE
+)
+
+rf_predictions <- predict(
+  rf_model,
+  newdata = test_data
+)
+
+actual_attendance <- test_data$attendance
+
+evaluate_model <- function(actual, predicted) {
+  c(
+    MAE = mean(abs(actual - predicted)),
+    RMSE = sqrt(mean((actual - predicted)^2))
+  )
+}
+
+model_results <- rbind(
+  "Baseline" = evaluate_model(
+    actual_attendance,
+    baseline_predictions
+  ),
+  "Linear Regression" = evaluate_model(
+    actual_attendance,
+    linear_predictions
+  ),
+  "Random Forest" = evaluate_model(
+    actual_attendance,
+    rf_predictions
+  )
+)
+```
+
+```{r}
+#| label: fig-model-performance
+#| fig-width: 10
+#| fig-height: 6
+#| fig-cap: "Predictive model errors on the 2024/25 test dataset."
+
+error_matrix <- t(model_results)
+
+par(mar = c(5, 5, 4, 2))
+
+positions <- barplot(
+  error_matrix,
+  beside = TRUE,
+  col = c("#153B50", "#2A9D8F"),
+  border = NA,
+  ylim = c(0, max(error_matrix) * 1.30),
+  main = "Predictive Model Performance",
+  ylab = "Prediction Error (Spectators)",
+  xlab = "Predictive Model"
+)
+
+text(
+  positions,
+  error_matrix,
+  labels = format(
+    round(error_matrix),
+    big.mark = ","
+  ),
+  pos = 3,
+  cex = 0.85
+)
+
+legend(
+  "topright",
+  legend = c("MAE", "RMSE"),
+  fill = c("#153B50", "#2A9D8F"),
+  bty = "n"
+)
+```
+
+**Key finding:** Random Forest achieved the lowest MAE and RMSE among the evaluated models on the chronological test dataset.
+
+**Business implication:** Random Forest demonstrates potential as a decision-support tool for attendance forecasting. However, prediction errors remain substantial, requiring additional contextual information and human judgment before operational implementation.
+
+Lower values indicate better predictive performance.
+
+# Actual vs. Predicted Attendance
+
+```{r}
+#| label: fig-prediction-accuracy
+#| fig-width: 9
+#| fig-height: 8
+#| fig-cap: "Random Forest predictions compared with actual match attendance in the 2024/25 season."
+
+plot_limit <- max(
+  actual_attendance,
+  rf_predictions
+) * 1.05
+
+par(mar = c(5, 5, 4, 2))
+
+plot(
+  actual_attendance,
+  rf_predictions,
+  pch = 19,
+  cex = 1.2,
+  col = adjustcolor("#2A9D8F", alpha.f = 0.65),
+  xlim = c(0, plot_limit),
+  ylim = c(0, plot_limit),
+  asp = 1,
+  main = "Random Forest: Actual vs. Predicted Attendance",
+  xlab = "Actual Attendance (Spectators)",
+  ylab = "Predicted Attendance (Spectators)",
+  bty = "l"
+)
+
+abline(
+  a = 0,
+  b = 1,
+  col = "#E76F51",
+  lwd = 3,
+  lty = 2
+)
+
+legend(
+  "topleft",
+  legend = c("Match Predictions", "Perfect Prediction"),
+  col = c("#2A9D8F", "#E76F51"),
+  pch = c(19, NA),
+  lty = c(NA, 2),
+  lwd = c(NA, 3),
+  bty = "n"
+)
+```
+
+**Key finding:** Although Random Forest achieved the strongest overall predictive performance among the evaluated models, differences between actual and predicted attendance demonstrate that forecasting uncertainty remains substantial.
+
+**Business implication:** Attendance forecasts should support planning rather than serve as definitive operational targets. Commercial departments should combine predictions with ticket sales, stadium capacity, marketing activities, and contextual knowledge.
+
+The diagonal reference line represents perfect predictions. Points above the line indicate overestimation, while points below indicate underestimation.
